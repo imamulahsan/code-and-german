@@ -1,1 +1,109 @@
-<p>flashcards works!</p>
+<div class="min-h-screen bg-gradient-to-b from-slate-50 to-blue-100 p-6 font-mono">
+  <div class="max-w-4xl mx-auto">
+
+    <h1 class="text-4xl font-bold text-indigo-600 text-center mb-8">
+      🧠 German Flashcards
+    </h1>
+
+    <!-- Step 1: Select Level -->
+    <div *ngIf="!selectedLevel" class="bg-white border-4 border-black p-6">
+      <h2 class="text-2xl font-bold mb-4">
+        Select Level
+      </h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <button
+          *ngFor="let level of levels"
+          (click)="selectLevel(level)"
+          class="bg-white border-4 border-black p-6 text-2xl font-bold hover:bg-indigo-600 hover:text-white transition-all"
+        >
+          {{ level }}
+        </button>
+      </div>
+    </div>
+
+    <!-- Step 2: Select Alphabet -->
+    <div *ngIf="selectedLevel && !selectedAlphabet" class="bg-white border-4 border-black p-6">
+      <button
+        (click)="resetSelection()"
+        class="mb-6 bg-white border-4 border-black px-4 py-2 font-bold hover:bg-indigo-600 hover:text-white"
+      >
+        ← Back to Levels
+      </button>
+
+      <h2 class="text-2xl font-bold mb-4">
+        {{ selectedLevel }} - Select Alphabet
+      </h2>
+
+      <div class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 gap-4">
+        <button
+          *ngFor="let alphabet of alphabets"
+          (click)="selectAlphabet(alphabet)"
+          class="bg-white border-4 border-black p-4 text-xl font-bold hover:bg-indigo-600 hover:text-white transition-all"
+        >
+          {{ alphabet }}
+        </button>
+      </div>
+    </div>
+
+    <!-- Step 3: Flashcard -->
+    <div *ngIf="currentCard">
+      <div class="flex justify-between items-center mb-4">
+        <button
+          (click)="selectedAlphabet = ''; filteredCards = []"
+          class="bg-white border-4 border-black px-4 py-2 font-bold hover:bg-indigo-600 hover:text-white"
+        >
+          ← Back to Alphabets
+        </button>
+
+        <p class="font-bold">
+          {{ selectedLevel }} / {{ selectedAlphabet }}
+        </p>
+      </div>
+
+      <div class="bg-white border-4 border-black p-8 text-center">
+        <p class="text-sm text-gray-500 mb-4">
+          Card {{ currentIndex + 1 }} / {{ filteredCards.length }}
+        </p>
+
+        <h2 class="text-4xl font-bold mb-6">
+          {{ currentCard.german }}
+        </h2>
+
+        <div *ngIf="showAnswer">
+          <p class="text-2xl text-indigo-600 font-bold mb-4">
+            {{ currentCard.english }}
+          </p>
+
+          <p class="text-gray-700">
+            {{ currentCard.example }}
+          </p>
+        </div>
+
+        <button
+          (click)="toggleAnswer()"
+          class="mt-6 bg-indigo-600 text-white border-4 border-black px-6 py-3 font-bold hover:bg-indigo-700"
+        >
+          {{ showAnswer ? 'Hide Answer' : 'Show Answer' }}
+        </button>
+      </div>
+
+      <div class="flex justify-between mt-6">
+        <button
+          (click)="previousCard()"
+          class="bg-white border-4 border-black px-5 py-3 font-bold hover:bg-indigo-600 hover:text-white"
+        >
+          ← Previous
+        </button>
+
+        <button
+          (click)="nextCard()"
+          class="bg-white border-4 border-black px-5 py-3 font-bold hover:bg-indigo-600 hover:text-white"
+        >
+          Next →
+        </button>
+      </div>
+    </div>
+
+  </div>
+</div>

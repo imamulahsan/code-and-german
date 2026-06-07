@@ -1,0 +1,37 @@
+<div class="min-h-screen bg-gradient-to-b from-slate-50 to-blue-100 p-6 font-mono">
+
+  <div class="max-w-6xl mx-auto">
+
+    <div class="bg-white border-4 border-black p-6 mb-8">
+      <h1 class="text-4xl font-bold text-amber-600 mb-2">
+        📗 Grammatik Aktiv A1
+      </h1>
+
+      <p class="text-gray-700">
+        Grammar explanations, exercises and solutions.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+
+      <div *ngFor="let lesson of [
+      1,2,3,4,5,6,7,8,9,10,
+      11,12,13,14,15,16,17,18,19,20,
+      21,22,23,24,25]"
+      class="bg-white border-4 border-black p-5 cursor-pointer hover:bg-indigo-600 hover:text-white transition-all">
+
+        <h2 class="text-xl font-bold">
+          Lesson {{lesson}}
+        </h2>
+
+        <p class="mt-2 text-sm">
+          Grammar Video
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>

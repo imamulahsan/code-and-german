@@ -1,0 +1,374 @@
+[
+  {
+    "german": "ab",
+    "english": "from",
+    "example": "Ab morgen muss ich arbeiten.",
+    "category": "A"
+  },
+  {
+    "german": "aber",
+    "english": "but",
+    "example": "Ich bin oft im Büro, aber nur für wenige Stunden.",
+    "category": "A"
+  },
+  {
+    "german": "abfahren",
+    "english": "to depart",
+    "example": "Wir fahren um zwölf Uhr ab.",
+    "category": "A"
+  },
+  {
+    "german": "die Abfahrt",
+    "english": "departure",
+    "example": "Vor der Abfahrt rufe ich an.",
+    "category": "A"
+  },
+  {
+    "german": "abgeben",
+    "english": "to hand over",
+    "example": "Ich muss meine Schlüssel abgeben.",
+    "category": "A"
+  },
+  {
+    "german": "abholen",
+    "english": "to pick up",
+    "example": "Wann kann ich den Schrank bei dir abholen?",
+    "category": "A"
+  },
+  {
+    "german": "Achtung",
+    "english": "attention",
+    "example": "Achtung! Das dürfen Sie nicht tun.",
+    "category": "A"
+  },
+  {
+    "german": "die Adresse",
+    "english": "address",
+    "example": "Können Sie mir seine Adresse sagen?",
+    "category": "A"
+  },
+  {
+    "german": "allein",
+    "english": "alone",
+    "example": "Er kommt allein.",
+    "category": "A"
+  },
+  {
+    "german": "alt",
+    "english": "old",
+    "example": "Mein Auto ist schon sehr alt.",
+    "category": "A"
+  },
+  {
+    "german": "anfangen",
+    "english": "to begin",
+    "example": "Der Unterricht fängt gleich an.",
+    "category": "A"
+  },
+  {
+    "german": "ankommen",
+    "english": "to arrive",
+    "example": "Wann kommt dieser Zug in Hamburg an?",
+    "category": "A"
+  },
+  {
+    "german": "anrufen",
+    "english": "to call",
+    "example": "Peter ruft kurz seine Freundin an.",
+    "category": "A"
+  },
+  {
+    "german": "antworten",
+    "english": "to answer",
+    "example": "Er antwortet nicht.",
+    "category": "A"
+  },
+  {
+    "german": "arbeiten",
+    "english": "to work",
+    "example": "Wo arbeiten Sie?",
+    "category": "A"
+  },
+  {
+    "german": "der Arzt",
+    "english": "doctor",
+    "example": "Morgen habe ich einen Termin bei meiner Ärztin.",
+    "category": "A"
+  },
+  {
+    "german": "aufstehen",
+    "english": "to get up",
+    "example": "Ich muss immer um vier Uhr aufstehen.",
+    "category": "A"
+  },
+  {
+    "german": "das Auto",
+    "english": "car",
+    "example": "Er kommt mit dem Auto.",
+    "category": "A"
+  },
+  {
+    "german": "das Baby",
+    "english": "baby",
+    "example": "Mein Kind ist noch ein Baby.",
+    "category": "B"
+  },
+  {
+    "german": "die Bäckerei",
+    "english": "bakery",
+    "example": "Ich geh mal schnell zur Bäckerei.",
+    "category": "B"
+  },
+  {
+    "german": "der Bahnhof",
+    "english": "train station",
+    "example": "Komme ich hier zum Bahnhof?",
+    "category": "B"
+  },
+  {
+    "german": "die Banane",
+    "english": "banana",
+    "example": "Drei Bananen, bitte!",
+    "category": "B"
+  },
+  {
+    "german": "das Bett",
+    "english": "bed",
+    "example": "Wir brauchen noch ein Kinderbett.",
+    "category": "B"
+  },
+  {
+    "german": "bezahlen",
+    "english": "to pay",
+    "example": "Wo muss ich bezahlen?",
+    "category": "B"
+  },
+  {
+    "german": "das Bier",
+    "english": "beer",
+    "example": "Noch ein Bier bitte.",
+    "category": "B"
+  },
+  {
+    "german": "bleiben",
+    "english": "to stay",
+    "example": "Ich bleibe heute zu Hause.",
+    "category": "B"
+  },
+  {
+    "german": "das Brot",
+    "english": "bread",
+    "example": "Haben Sie auch Weißbrot?",
+    "category": "B"
+  },
+  {
+    "german": "der Bruder",
+    "english": "brother",
+    "example": "Sein Bruder arbeitet auch hier.",
+    "category": "B"
+  },
+  {
+    "german": "das Buch",
+    "english": "book",
+    "example": "Gute Bücher sind oft sehr teuer.",
+    "category": "B"
+  },
+  {
+    "german": "der Bus",
+    "english": "bus",
+    "example": "Wann kommt der nächste Bus?",
+    "category": "B"
+  },
+  {
+    "german": "die Butter",
+    "english": "butter",
+    "example": "Für mich bitte ein Brötchen mit Butter und Käse.",
+    "category": "B"
+  },
+  {
+  "german": "das Café",
+  "english": "café",
+  "example": "Sollen wir uns im Café treffen?",
+  "category": "C"
+},
+{
+  "german": "die CD",
+  "english": "CD",
+  "example": "Bring bitte deine Lieblings-CD mit.",
+  "category": "C"
+},
+{
+  "german": "der Chef",
+  "english": "boss",
+  "example": "Wir haben eine neue Chefin.",
+  "category": "C"
+},
+{
+  "german": "circa / ca.",
+  "english": "approximately",
+  "example": "Von Mainz nach Frankfurt sind es circa fünfzig Kilometer.",
+  "category": "C"
+},
+{
+  "german": "der Computer",
+  "english": "computer",
+  "example": "Wann bekommst du deinen neuen Computer?",
+  "category": "C"
+},
+{
+  "german": "danken",
+  "english": "to thank",
+  "example": "Ich danke Ihnen für die Einladung.",
+  "category": "D"
+},
+{
+  "german": "dann",
+  "english": "then",
+  "example": "Ich muss noch schnell zur Post, dann komme ich.",
+  "category": "D"
+},
+{
+  "german": "das Datum",
+  "english": "date",
+  "example": "Bitte schreiben Sie noch das Datum auf das Formular.",
+  "category": "D"
+},
+{
+  "german": "dauern",
+  "english": "to last / take time",
+  "example": "Wie lange dauert der Film?",
+  "category": "D"
+},
+{
+  "german": "dürfen",
+  "english": "to be allowed to",
+  "example": "Sie dürfen hier nicht rauchen.",
+  "category": "D"
+},
+{
+  "german": "die Ecke",
+  "english": "corner",
+  "example": "An der nächsten Ecke links.",
+  "category": "E"
+},
+{
+  "german": "das Ei",
+  "english": "egg",
+  "example": "Möchtest du ein Ei zum Frühstück?",
+  "category": "E"
+},
+{
+  "german": "einfach",
+  "english": "easy / simple",
+  "example": "Die Prüfung ist ganz einfach.",
+  "category": "E"
+},
+{
+  "german": "einkaufen",
+  "english": "to shop",
+  "example": "Ich muss noch für morgen einkaufen.",
+  "category": "E"
+},
+{
+  "german": "essen",
+  "english": "to eat",
+  "example": "Was gibt es zu essen?",
+  "category": "E"
+},
+{
+  "german": "fahren",
+  "english": "to drive / travel",
+  "example": "Ich fahre mit dem Auto zur Arbeit.",
+  "category": "F"
+},
+{
+  "german": "die Fahrkarte",
+  "english": "ticket",
+  "example": "Hast du schon eine Fahrkarte?",
+  "category": "F"
+},
+{
+  "german": "das Fahrrad",
+  "english": "bicycle",
+  "example": "Fährst du mit dem Fahrrad oder mit dem Auto?",
+  "category": "F"
+},
+{
+  "german": "die Familie",
+  "english": "family",
+  "example": "Meine Familie lebt in Spanien.",
+  "category": "F"
+},
+{
+  "german": "finden",
+  "english": "to find",
+  "example": "Wir müssen den Schlüssel finden.",
+  "category": "F"
+},
+{
+  "german": "fragen",
+  "english": "to ask",
+  "example": "Er möchte Sie etwas fragen.",
+  "category": "F"
+},
+{
+  "german": "die Frau",
+  "english": "woman / Mrs.",
+  "example": "Das ist Frau Becker.",
+  "category": "F"
+},
+{
+  "german": "der Freund",
+  "english": "friend",
+  "example": "Das ist ein Freund von mir.",
+  "category": "F"
+},
+{
+  "german": "der Garten",
+  "english": "garden",
+  "example": "Wir haben leider keinen Garten.",
+  "category": "G"
+},
+{
+  "german": "geben",
+  "english": "to give",
+  "example": "Kannst du mir bitte deinen Kugelschreiber geben?",
+  "category": "G"
+},
+{
+  "german": "gehen",
+  "english": "to go",
+  "example": "Jetzt muss ich leider gehen.",
+  "category": "G"
+},
+{
+  "german": "das Geld",
+  "english": "money",
+  "example": "Hast du noch Geld?",
+  "category": "G"
+},
+{
+  "german": "gern / gerne",
+  "english": "gladly / like to",
+  "example": "Ich gehe gerne einkaufen.",
+  "category": "G"
+},
+{
+  "german": "das Geschenk",
+  "english": "gift",
+  "example": "Danke für das schöne Geschenk.",
+  "category": "G"
+},
+{
+  "german": "gestern",
+  "english": "yesterday",
+  "example": "Gestern war ich krank.",
+  "category": "G"
+},
+{
+  "german": "gut",
+  "english": "good",
+  "example": "Das finde ich gut.",
+  "category": "G"
+}
+]
