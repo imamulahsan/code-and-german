@@ -2,6 +2,16 @@
 
   <div class="max-w-6xl mx-auto">
 
+    <!-- Back Button -->
+    <div class="mb-6">
+      <button
+        (click)="goBack()"
+        class="bg-white border-4 border-black px-4 py-2 font-bold hover:bg-indigo-600 hover:text-white transition-all"
+      >
+        ← Back
+      </button>
+    </div>
+
     <!-- Header -->
     <div class="bg-white border-4 border-black p-6 mb-8">
       <h1 class="text-4xl font-bold text-indigo-600 mb-2">
@@ -15,7 +25,6 @@
 
     <!-- Video Player -->
     <div class="bg-white border-4 border-black p-4 mb-8">
-
       <h2 class="text-2xl font-bold text-indigo-600 mb-4">
         {{ selectedChapter.title }}
       </h2>
@@ -29,18 +38,15 @@
           allowfullscreen>
         </iframe>
       </div>
-
     </div>
 
     <!-- Chapters -->
     <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-
       <div
         *ngFor="let chapter of chapters"
         (click)="selectChapter(chapter)"
         class="bg-white border-4 border-black p-5 cursor-pointer hover:bg-indigo-600 hover:text-white transition-all"
       >
-
         <h2 class="text-xl font-bold">
           {{ chapter.title }}
         </h2>
@@ -48,9 +54,7 @@
         <p class="mt-2 text-sm">
           Click to watch
         </p>
-
       </div>
-
     </div>
 
   </div>
