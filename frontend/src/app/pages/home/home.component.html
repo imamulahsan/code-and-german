@@ -2,65 +2,131 @@
 
   <!-- Header -->
   <h1 class="text-3xl md:text-5xl text-indigo-600 text-center font-bold mb-4">
-    🕹️ Select Your German Level
+    🕹️ Code & German
   </h1>
 
   <p class="text-center uppercase text-sm tracking-wide text-gray-700">
-    Learn. Level Up. Speak Like a Pro.
+    Learn German. Build your future in Germany.
   </p>
 
   <!-- Pixel Avatar Guide -->
-  <div class="flex flex-col md:flex-row justify-center items-center gap-4 mt-10">
+  <div class="flex flex-col md:flex-row justify-center items-center gap-4 mt-8">
     <img src="assets/Code1.png" class="w-20 h-20 border-4 border-black" alt="Mascot">
 
     <p class="bg-white p-4 border-4 border-black max-w-md text-sm text-gray-800">
-      <span class="text-indigo-600 font-bold">Hey!</span> I'm your language guide.<br>
-      Choose a level to begin your German adventure!
+      <span class="text-indigo-600 font-bold">Hey!</span> Choose a German level or explore your future pathway in Germany.
     </p>
   </div>
 
-  <!-- Retro Info Box -->
-  <div class="mt-10 mx-auto max-w-xl bg-black text-green-400 p-4 border-4 border-green-600 text-xs">
-    SYSTEM BOOTED...<br>
-    GERMAN TRAINING MODULE ONLINE<br>
-    SELECT LEVEL TO INITIATE LANGUAGE UPGRADE 🧠
-  </div>
+  <!-- German Language Section -->
+  <section class="mt-10">
+    <h2 class="text-2xl md:text-3xl text-indigo-600 text-center font-bold mb-2">
+      🇩🇪 German Language Courses
+    </h2>
 
-  <!-- Level Cards -->
-  <div class="flex flex-wrap justify-center gap-6 md:gap-8 mt-12">
+    <p class="text-center text-gray-700 mb-6">
+      Start learning German with structured A1, A2, and B1 resources.
+    </p>
 
-    <!-- A1 -->
-    <div
-      routerLink="/level/a1"
-      class="cursor-pointer bg-white border-4 border-black p-6 w-full sm:w-64 hover:bg-indigo-400 hover:text-white transition-all hover:scale-105"
-    >
-      <h2 class="text-2xl font-bold text-indigo-900">
-        Level A1
-      </h2>
-      <p class="mt-2 text-sm">Beginner Videos</p>
+    <div class="flex flex-wrap justify-center gap-6 md:gap-8">
+
+      <!-- A1 -->
+      <div
+        routerLink="/level/a1"
+        class="cursor-pointer bg-white border-4 border-black p-6 w-full sm:w-64 hover:bg-indigo-400 hover:text-white transition-all hover:scale-105"
+      >
+        <h2 class="text-2xl font-bold text-indigo-900">
+          Level A1
+        </h2>
+        <p class="mt-2 text-sm">Beginner Videos</p>
+      </div>
+
+      <!-- A2 -->
+      <div
+        routerLink="/level/a2"
+        class="cursor-pointer bg-white border-4 border-black p-6 w-full sm:w-64 hover:bg-indigo-400 hover:text-white transition-all hover:scale-105"
+      >
+        <h2 class="text-2xl font-bold text-emerald-600">
+          Level A2
+        </h2>
+        <p class="mt-2 text-sm">Upper Beginner</p>
+      </div>
+
+      <!-- B1 -->
+      <div
+        routerLink="/level/b1"
+        class="cursor-pointer bg-white border-4 border-black p-6 w-full sm:w-64 hover:bg-indigo-400 hover:text-white transition-all hover:scale-105"
+      >
+        <h2 class="text-2xl font-bold text-amber-600">
+          Level B1
+        </h2>
+        <p class="mt-2 text-sm">Intermediate</p>
+      </div>
+
     </div>
+  </section>
 
-    <!-- A2 -->
-    <div
-      routerLink="/level/a2"
-      class="cursor-pointer bg-white border-4 border-black p-6 w-full sm:w-64 hover:bg-indigo-400 hover:text-white transition-all hover:scale-105"
-    >
-      <h2 class="text-2xl font-bold text-emerald-600">
-        Level A2
-      </h2>
-      <p class="mt-2 text-sm">Upper Beginner</p>
+  <!-- Germany Pathway Section -->
+  <section class="mt-12">
+    <h2 class="text-2xl md:text-3xl text-indigo-600 text-center font-bold mb-2">
+      🛫 Germany Pathways
+    </h2>
+
+    <p class="text-center text-gray-700 mb-6">
+      Explore Ausbildung, university study, and other routes to Germany.
+    </p>
+
+    <div class="flex flex-wrap justify-center gap-6 md:gap-8">
+
+      <!-- Ausbildung -->
+      <div
+        routerLink="/ausbildung"
+        class="cursor-pointer bg-white border-4 border-black p-6 w-full sm:w-64 hover:bg-indigo-400 hover:text-white transition-all hover:scale-105"
+      >
+        <div class="text-4xl mb-4">🛠️</div>
+
+        <h2 class="text-2xl font-bold text-indigo-900">
+          Ausbildung
+        </h2>
+
+        <p class="mt-2 text-sm">
+          Vocational training, requirements, salary, and application process.
+        </p>
+      </div>
+
+      <!-- University Study -->
+      <div
+        routerLink="/university-study"
+        class="cursor-pointer bg-white border-4 border-black p-6 w-full sm:w-64 hover:bg-indigo-400 hover:text-white transition-all hover:scale-105"
+      >
+        <div class="text-4xl mb-4">🎓</div>
+
+        <h2 class="text-2xl font-bold text-emerald-600">
+          University Study
+        </h2>
+
+        <p class="mt-2 text-sm">
+          Bachelor, Master, admission, blocked account, and student visa basics.
+        </p>
+      </div>
+
+      <!-- Pathways to Germany -->
+      <div
+        routerLink="/pathways-germany"
+        class="cursor-pointer bg-white border-4 border-black p-6 w-full sm:w-64 hover:bg-indigo-400 hover:text-white transition-all hover:scale-105"
+      >
+        <div class="text-4xl mb-4">🛫</div>
+
+        <h2 class="text-2xl font-bold text-amber-600">
+          Pathways
+        </h2>
+
+        <p class="mt-2 text-sm">
+          Explore different options to move, study, work, or train in Germany.
+        </p>
+      </div>
+
     </div>
+  </section>
 
-    <!-- B1 -->
-    <div
-      routerLink="/level/b1"
-      class="cursor-pointer bg-white border-4 border-black p-6 w-full sm:w-64 hover:bg-indigo-400 hover:text-white transition-all hover:scale-105"
-    >
-      <h2 class="text-2xl font-bold text-amber-600">
-        Level B1
-      </h2>
-      <p class="mt-2 text-sm">Intermediate</p>
-    </div>
-
-  </div>
 </div>

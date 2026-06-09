@@ -16,6 +16,15 @@ import { A2NetzwerkExercisebookComponent } from './pages/a2-netzwerk-exerciseboo
 import { B1GrammatikAktivComponent } from './pages/b1-grammatik-aktiv/b1-grammatik-aktiv.component';
 import { B1NetzwerkCoursebookComponent } from './pages/b1-netzwerk-coursebook/b1-netzwerk-coursebook.component';
 import { B1NetzwerkExercisebookComponent } from './pages/b1-netzwerk-exercisebook/b1-netzwerk-exercisebook.component';
+import { AusbildungComponent } from './pages/ausbildung/ausbildung.component';
+import { UniversityStudyComponent } from './pages/university-study/university-study.component';
+import { PathwaysGermanyComponent } from './pages/pathways-germany/pathways-germany.component';
+import { AusbildungApplicationComponent } from './pages/ausbildung-application/ausbildung-application.component';
+import { AusbildungBasicsComponent } from './pages/ausbildung-basics/ausbildung-basics.component';
+import { AusbildungRequirementsComponent } from './pages/ausbildung-requirements/ausbildung-requirements.component';
+import { UniversityStudyApplicationComponent } from './pages/university-study-application/university-study-application.component';
+import { UniversityStudyBasicsComponent } from './pages/university-study-basics/university-study-basics.component';
+import { UniversityStudyRequirementsComponent } from './pages/university-study-requirements/university-study-requirements.component';
 
 const routes: Routes = [
   { path: '', component: HomeComponent },
@@ -34,6 +43,15 @@ const routes: Routes = [
 { path: 'level/b1/netzwerk-coursebook', component: B1NetzwerkCoursebookComponent },
 { path: 'level/b1/netzwerk-exercisebook', component: B1NetzwerkExercisebookComponent },
 { path: 'level/b1/grammatik-aktiv', component: B1GrammatikAktivComponent },
+ { path: 'ausbildung', component: AusbildungComponent },
+  { path: 'university-study', component: UniversityStudyComponent },
+  { path: 'pathways-germany', component: PathwaysGermanyComponent },
+  { path: 'ausbildung/basics', component: AusbildungBasicsComponent },
+{ path: 'ausbildung/requirements', component: AusbildungRequirementsComponent },
+{ path: 'ausbildung/application', component: AusbildungApplicationComponent },
+{ path: 'university-study/basics', component: UniversityStudyBasicsComponent },
+{ path: 'university-study/requirements', component: UniversityStudyRequirementsComponent },
+{ path: 'university-study/application', component: UniversityStudyApplicationComponent },
 ];
 
 @NgModule({

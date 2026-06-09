@@ -21,6 +21,15 @@ import { A2GrammatikAktivComponent } from './pages/a2-grammatik-aktiv/a2-grammat
 import { B1NetzwerkCoursebookComponent } from './pages/b1-netzwerk-coursebook/b1-netzwerk-coursebook.component';
 import { B1NetzwerkExercisebookComponent } from './pages/b1-netzwerk-exercisebook/b1-netzwerk-exercisebook.component';
 import { B1GrammatikAktivComponent } from './pages/b1-grammatik-aktiv/b1-grammatik-aktiv.component';
+import { AusbildungComponent } from './pages/ausbildung/ausbildung.component';
+import { UniversityStudyComponent } from './pages/university-study/university-study.component';
+import { PathwaysGermanyComponent } from './pages/pathways-germany/pathways-germany.component';
+import { AusbildungBasicsComponent } from './pages/ausbildung-basics/ausbildung-basics.component';
+import { AusbildungRequirementsComponent } from './pages/ausbildung-requirements/ausbildung-requirements.component';
+import { AusbildungApplicationComponent } from './pages/ausbildung-application/ausbildung-application.component';
+import { UniversityStudyBasicsComponent } from './pages/university-study-basics/university-study-basics.component';
+import { UniversityStudyRequirementsComponent } from './pages/university-study-requirements/university-study-requirements.component';
+import { UniversityStudyApplicationComponent } from './pages/university-study-application/university-study-application.component';
 
 @NgModule({
   declarations: [
@@ -41,7 +50,16 @@ import { B1GrammatikAktivComponent } from './pages/b1-grammatik-aktiv/b1-grammat
     A2GrammatikAktivComponent,
     B1NetzwerkCoursebookComponent,
     B1NetzwerkExercisebookComponent,
-    B1GrammatikAktivComponent
+    B1GrammatikAktivComponent,
+    AusbildungComponent,
+    UniversityStudyComponent,
+    PathwaysGermanyComponent,
+    AusbildungBasicsComponent,
+    AusbildungRequirementsComponent,
+    AusbildungApplicationComponent,
+    UniversityStudyBasicsComponent,
+    UniversityStudyRequirementsComponent,
+    UniversityStudyApplicationComponent
   ],
   imports: [
     BrowserModule,
