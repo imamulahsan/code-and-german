@@ -1,55 +1,213 @@
-<div class="min-h-screen bg-gradient-to-b from-slate-50 to-blue-100 p-6 md:p-8 font-mono">
-  <div class="max-w-5xl mx-auto">
-
-    <div class="mb-6">
-      <button
-        routerLink="/"
-        class="bg-white border-4 border-black px-4 py-2 font-bold hover:bg-indigo-600 hover:text-white transition-all"
+<main class="university-page">
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a routerLink="/">Home</a><span aria-hidden="true">/</span
+      ><span aria-current="page">University Study</span>
+    </nav>
+    <header>
+      <div>
+        <p class="eyebrow">
+          <span class="dot"></span> YOUR NEXT CHAPTER / GERMANY
+        </p>
+        <div class="hero-meta">
+          <span>INTERNATIONAL STUDENTS</span><span>18 topics</span
+          ><span>One place to begin</span>
+        </div>
+        <h1>Big ideas.<br /><em>New horizons.</em></h1>
+        <p class="intro">
+          Picture your future at a German university. Explore the basics,
+          understand what to check, and find your way from a first idea to an
+          application.
+        </p>
+        <div class="hero-actions">
+          <a class="primary" href="/university-study#study-guide"
+            >Explore your study pathway ↗</a
+          ><a class="secondary" routerLink="/level/b1"
+            >Keep building your German →</a
+          >
+        </div>
+        <p class="hero-caption">
+          Bachelor or Master. Your story starts with a little curiosity.
+        </p>
+      </div>
+      <div class="campus-art" aria-hidden="true">
+        <div class="art-label">STUDY / DISCOVER / BELONG</div>
+        <strong>UNI<span>.</span></strong>
+        <div class="campus">
+          <div class="building one"></div>
+          <div class="building two"></div>
+          <div class="building three"></div>
+        </div>
+        <span class="art-bottom">A NEW PLACE. YOUR NEXT POSSIBILITY.</span>
+      </div>
+    </header>
+    <section id="study-guide" class="guide" aria-labelledby="guide-title">
+      <div class="heading">
+        <h2 id="guide-title">Find your starting point.</h2>
+        <span>01 — YOUR STUDY PATHWAY</span>
+      </div>
+      <div
+        class="section-grid"
+        role="group"
+        aria-label="University study sections"
       >
-        ← Back to Home
-      </button>
+        <button
+          *ngFor="let item of sections"
+          type="button"
+          class="section-card"
+          [class.active]="selectedSection === item.id"
+          [attr.aria-pressed]="selectedSection === item.id"
+          (click)="selectSection(item.id)"
+        >
+          <span class="section-number"
+            >{{ item.number }} / {{ item.label }}</span
+          ><strong>{{ item.name }}</strong>
+          <p>{{ item.description }}</p>
+          <span class="section-arrow" aria-hidden="true">{{
+            selectedSection === item.id ? "●" : "↗"
+          }}</span>
+        </button>
+      </div>
+    </section>
+    <section class="topic-section" aria-labelledby="topics-title">
+      <div class="heading">
+        <div>
+          <p class="eyebrow">02 — YOUR GUIDE COLLECTION</p>
+          <h2 id="topics-title">{{ section.name }}</h2>
+        </div>
+        <span>6 GUIDES / ONE STEP AT A TIME</span>
+      </div>
+      <div class="topic-grid">
+        <button
+          *ngFor="let topic of visibleTopics; let i = index"
+          type="button"
+          class="topic-card"
+          [class.selected]="selectedTopicId === topic.id"
+          [attr.aria-pressed]="selectedTopicId === topic.id"
+          (click)="selectTopic(topic, guideDetails)"
+        >
+          <div class="topic-art">
+            <span>UNIVERSITY / GERMANY</span
+            ><strong aria-hidden="true"
+              >{{ i + 1 < 10 ? "0" : "" }}{{ i + 1 }}</strong
+            ><span class="topic-category">{{ section.name | uppercase }}</span>
+          </div>
+          <div class="topic-copy">
+            <div>
+              <h3>{{ topic.title }}</h3>
+              <span *ngIf="exploredTopics.has(topic.id)" class="explored"
+                >✓</span
+              >
+            </div>
+            <p>{{ topic.shortText }}</p>
+            <span class="topic-action">{{
+              selectedTopicId === topic.id
+                ? "Selected guide ↓"
+                : "Explore this guide ↗"
+            }}</span>
+          </div>
+        </button>
+      </div>
+    </section>
+    <section
+      #guideDetails
+      class="detail"
+      aria-labelledby="detail-title"
+      aria-live="polite"
+    >
+      <div class="detail-intro">
+        <p class="eyebrow">YOUR GUIDE / {{ section.name | uppercase }}</p>
+        <h2 id="detail-title">{{ selectedTopic.title }}</h2>
+        <p>{{ selectedTopic.description }}</p>
+        <button
+          class="explored-button"
+          type="button"
+          [attr.aria-pressed]="exploredTopics.has(selectedTopicId)"
+          (click)="toggleExplored()"
+        >
+          {{
+            exploredTopics.has(selectedTopicId)
+              ? "✓ Explored · Undo"
+              : "+ Mark as explored"
+          }}
+        </button>
+      </div>
+      <div class="detail-steps">
+        <p class="eyebrow">YOUR NEXT SMALL STEPS</p>
+        <ol>
+          <li *ngFor="let step of selectedTopic.steps">{{ step }}</li>
+        </ol>
+        <a
+          class="source-link"
+          [href]="selectedTopic.sourceUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+          >{{ selectedTopic.sourceLabel }} ↗</a
+        >
+      </div>
+    </section>
+    <div class="study-progress">
+      <span aria-live="polite"
+        >{{ exploredTopics.size }} of {{ topics.length }} guides explored
+        <small>For this visit</small></span
+      >
+      <div
+        class="progress-track"
+        role="progressbar"
+        aria-label="University guides explored"
+        [attr.aria-valuenow]="exploredTopics.size"
+        aria-valuemin="0"
+        [attr.aria-valuemax]="topics.length"
+      >
+        <span [style.width.%]="progress"></span>
+      </div>
     </div>
-
-    <div class="bg-white border-4 border-black p-6 mb-8">
-      <h1 class="text-3xl md:text-4xl font-bold text-emerald-600 mb-3">
-        🎓 University Study in Germany
-      </h1>
-
-      <p class="text-gray-700">
-        Learn about studying Bachelor’s or Master’s in Germany, admission requirements, blocked account, visa, and application steps.
+    <aside class="language-note">
+      <div>
+        <p class="eyebrow">A LANGUAGE OPENS DOORS</p>
+        <h2>Build your German.<br /><em>Keep your options growing.</em></h2>
+        <p>
+          Keep learning toward B1, and check the language requirements of every
+          programme on your shortlist.
+        </p>
+      </div>
+      <a class="primary" routerLink="/level/b1">Explore B1 resources →</a>
+    </aside>
+    <section class="official-resources" aria-labelledby="sources-title">
+      <div class="heading">
+        <h2 id="sources-title">Go straight to the source.</h2>
+        <span>OFFICIAL GUIDANCE</span>
+      </div>
+      <div class="source-grid">
+        <a
+          href="https://www.daad.de/en/studying-in-germany/requirements/overview/"
+          target="_blank"
+          rel="noopener noreferrer"
+          ><strong>DAAD ↗</strong
+          ><span>Study requirements and planning</span></a
+        ><a
+          href="https://www.uni-assist.de/en/how-to-apply/"
+          target="_blank"
+          rel="noopener noreferrer"
+          ><strong>uni-assist ↗</strong
+          ><span>Application routes and documents</span></a
+        ><a
+          href="https://www.make-it-in-germany.com/en/visa-recognition/visa-types/studying"
+          target="_blank"
+          rel="noopener noreferrer"
+          ><strong>Make it in Germany ↗</strong
+          ><span>Official study visa guidance</span></a
+        >
+      </div>
+      <p class="source-note">
+        Start here, then confirm the current requirements with your chosen
+        university and the relevant official authority. Programme rules, fees,
+        deadlines, and entry requirements can differ.
       </p>
-    </div>
-
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-
-      <div
-        routerLink="/university-study/basics"
-        class="cursor-pointer bg-white border-4 border-black p-6 hover:bg-indigo-600 hover:text-white transition-all hover:scale-105"
-      >
-        <div class="text-4xl mb-4">📘</div>
-        <h2 class="text-2xl font-bold mb-2">Study Basics</h2>
-        <p class="text-sm">University types, degrees, semesters, and tuition fees.</p>
-      </div>
-
-      <div
-        routerLink="/university-study/requirements"
-        class="cursor-pointer bg-white border-4 border-black p-6 hover:bg-indigo-600 hover:text-white transition-all hover:scale-105"
-      >
-        <div class="text-4xl mb-4">📄</div>
-        <h2 class="text-2xl font-bold mb-2">Requirements</h2>
-        <p class="text-sm">Language, certificates, GPA, APS, and admission basics.</p>
-      </div>
-
-      <div
-        routerLink="/university-study/application"
-        class="cursor-pointer bg-white border-4 border-black p-6 hover:bg-indigo-600 hover:text-white transition-all hover:scale-105"
-      >
-        <div class="text-4xl mb-4">✉️</div>
-        <h2 class="text-2xl font-bold mb-2">Application Process</h2>
-        <p class="text-sm">University search, uni-assist, documents, visa, and deadlines.</p>
-      </div>
-
-    </div>
-
+    </section>
+    <footer>
+      <span>A new place. A future you can make your own.</span
+      ><a routerLink="/">← Back to home</a>
+    </footer>
   </div>
-</div>
+</main>

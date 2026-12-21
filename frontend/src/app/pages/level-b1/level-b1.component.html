@@ -1,112 +1,177 @@
-<div class="min-h-screen bg-gradient-to-b from-slate-50 to-blue-100 p-6 md:p-8 font-mono">
-
-  <div class="max-w-5xl mx-auto">
-
-    <!-- Back Button -->
-    <div class="mb-6">
-      <button
-        routerLink="/"
-        class="bg-white border-4 border-black px-4 py-2 font-bold hover:bg-indigo-600 hover:text-white transition-all"
-      >
-        ← Back to Levels
-      </button>
-    </div>
-
-    <!-- Header -->
-    <div class="bg-white border-4 border-black p-6 mb-8">
-      <h1 class="text-3xl md:text-4xl font-bold text-indigo-600 mb-3">
-        🇩🇪 German B1 Learning Resources
-      </h1>
-
-      <p class="text-gray-700">
-        Strengthen your intermediate German with B1 lessons, workbook solutions, and grammar practice.
-      </p>
-    </div>
-
-    <!-- Future Notice -->
-    <div class="bg-amber-100 border-4 border-amber-500 p-4 mb-8">
-      <h2 class="font-bold text-lg mb-2">
-        📢 Future Update
-      </h2>
-
-      <p>
-        These resources are currently available for free. A free account may be required in the future
-        to track progress and unlock additional study materials.
-      </p>
-    </div>
-
-    <!-- Learning Resources -->
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-
-      <!-- Netzwerk Coursebook -->
-      <div
-        routerLink="/level/b1/netzwerk-coursebook"
-        class="cursor-pointer bg-white border-4 border-black p-6 hover:bg-indigo-600 hover:text-white transition-all hover:scale-105"
-      >
-        <div class="text-4xl mb-4">📘</div>
-
-        <h2 class="text-2xl font-bold mb-2">
-          Netzwerk B1 Coursebook
-        </h2>
-
-        <p class="text-sm">
-          Complete chapter explanations and video lessons.
+<main class="b1-page">
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a routerLink="/">Home</a><span aria-hidden="true">/</span
+      ><span aria-current="page">B1 resources</span>
+    </nav>
+    <header class="page-header">
+      <div>
+        <p class="eyebrow"><span class="dot"></span> YOUR B1 LEARNING SPACE</p>
+        <h1>More confidence.<br /><em>One resource at a time.</em></h1>
+        <p class="intro">
+          Build your vocabulary, work through your books, and make sense of
+          German grammar. Your B1 resources, all in one place.
         </p>
-
-        <div class="mt-4 font-bold">
-          12 Lessons →
+      </div>
+      <div class="level-stamp" aria-hidden="true">
+        <span>DEUTSCH</span><strong>B<span>1</span></strong
+        ><small>KEEP MOVING FORWARD</small>
+      </div>
+    </header>
+    <section class="resources" aria-labelledby="resources-title">
+      <div class="section-heading">
+        <h2 id="resources-title">Choose your next step.</h2>
+        <span>01 — YOUR RESOURCES</span>
+      </div>
+      <div class="resource-grid">
+        <a class="resource-card flashcards" routerLink="/flashcards"
+          ><div class="card-label">
+            <span>BUILD YOUR VOCABULARY</span><span aria-hidden="true">↗</span>
+          </div>
+          <div class="card-visual" aria-hidden="true">
+            <img
+              src="assets/b1-resources/flashcards.webp"
+              width="960"
+              height="640"
+              alt=""
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="card-copy">
+            <span class="resource-name">TOPIC-BASED VOCABULARY</span>
+            <h3>B1 Flashcards</h3>
+            <p>
+              Explore everyday topics with word meanings, German examples, and
+              English translations.
+            </p>
+            <span class="card-action"
+              >View flashcards <b aria-hidden="true">→</b></span
+            >
+          </div></a
+        >
+        <a
+          class="resource-card coursebook"
+          routerLink="/level/b1/netzwerk-coursebook"
+          ><div class="card-label">
+            <span>UNDERSTAND THE LESSON</span><span aria-hidden="true">↗</span>
+          </div>
+          <div class="card-visual" aria-hidden="true">
+            <img
+              src="assets/b1-resources/coursebook.webp"
+              width="960"
+              height="640"
+              alt=""
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="card-copy">
+            <span class="resource-name">NETZWERK B1</span>
+            <h3>Coursebook Solve</h3>
+            <p>
+              Work through coursebook chapters with video explanations and
+              solutions.
+            </p>
+            <span class="card-action"
+              >Explore coursebook <b aria-hidden="true">→</b></span
+            >
+          </div></a
+        >
+        <a
+          class="resource-card exercisebook"
+          routerLink="/level/b1/netzwerk-exercisebook"
+          ><div class="card-label">
+            <span>PUT LEARNING INTO PRACTICE</span
+            ><span aria-hidden="true">↗</span>
+          </div>
+          <div class="card-visual" aria-hidden="true">
+            <img
+              src="assets/b1-resources/exercisebook.webp"
+              width="960"
+              height="640"
+              alt=""
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="card-copy">
+            <span class="resource-name">NETZWERK B1</span>
+            <h3>Exercise Book Solve</h3>
+            <p>
+              Explore workbook solutions and follow the explanations behind each
+              exercise.
+            </p>
+            <span class="card-action"
+              >Explore exercises <b aria-hidden="true">→</b></span
+            >
+          </div></a
+        >
+        <a class="resource-card grammar" routerLink="/level/b1/grammatik-aktiv"
+          ><div class="card-label">
+            <span>MAKE THE RULES CLICK</span><span aria-hidden="true">↗</span>
+          </div>
+          <div class="card-visual" aria-hidden="true">
+            <img
+              src="assets/b1-resources/grammar.webp"
+              width="960"
+              height="640"
+              alt=""
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="card-copy">
+            <span class="resource-name">GRAMMATIK AKTIV B1</span>
+            <h3>Grammar Solve</h3>
+            <p>
+              Connect the rules with examples through grammar explanations and
+              solutions.
+            </p>
+            <span class="card-action"
+              >Explore grammar <b aria-hidden="true">→</b></span
+            >
+          </div></a
+        >
+      </div>
+    </section>
+    <section class="exam-section" aria-labelledby="exam-title">
+      <div class="section-heading">
+        <h2 id="exam-title">Exam Preparation</h2>
+        <span>02 — PUT IT ALL TOGETHER</span>
+      </div>
+      <div class="exam-row">
+        <div class="exam-intro">
+          <span class="eyebrow">A LITTLE PRACTICE. A CLEARER PLAN.</span>
+          <h3>Four skills.<br /><em>One confident you.</em></h3>
+          <p>
+            Choose a skill to explore its video library, or open the exam
+            preparation hub and find your focus.
+          </p>
+          <a class="exam-entry-link" routerLink="/level/b1/exam-preparation"
+            >Open exam preparation ↗</a
+          >
+        </div>
+        <div class="exam-practice">
+          <nav class="skill-picker" aria-label="Exam preparation sections">
+            <a
+              *ngFor="let item of examSkills"
+              routerLink="/level/b1/exam-preparation"
+              [queryParams]="{ skill: item.id }"
+              ><strong lang="de">{{ item.name }}</strong
+              ><span>{{ item.english }}</span></a
+            >
+          </nav>
+          <p class="exam-hint">
+            Every skill has its own video links and a self-guided practice
+            activity. Select Lesen, Hören, Schreiben, or Sprechen to begin.
+          </p>
         </div>
       </div>
-
-      <!-- Netzwerk Exercise Book -->
-      <div
-        routerLink="/level/b1/netzwerk-exercisebook"
-        class="cursor-pointer bg-white border-4 border-black p-6 hover:bg-indigo-600 hover:text-white transition-all hover:scale-105"
-      >
-        <div class="text-4xl mb-4">📙</div>
-
-        <h2 class="text-2xl font-bold mb-2">
-          Netzwerk B1 Exercise Book
-        </h2>
-
-        <p class="text-sm">
-          Workbook solutions and exercise explanations.
-        </p>
-
-        <div class="mt-4 font-bold">
-          12 Lessons →
-        </div>
-      </div>
-
-      <!-- Grammatik Aktiv -->
-      <div
-        routerLink="/level/b1/grammatik-aktiv"
-        class="cursor-pointer bg-white border-4 border-black p-6 hover:bg-indigo-600 hover:text-white transition-all hover:scale-105"
-      >
-        <div class="text-4xl mb-4">📗</div>
-
-        <h2 class="text-2xl font-bold mb-2">
-          Grammatik Aktiv B1
-        </h2>
-
-        <p class="text-sm">
-          Grammar explanations, exercises, and complete solutions.
-        </p>
-
-        <div class="mt-4 font-bold">
-          25 Lessons →
-        </div>
-      </div>
-
-    </div>
-
-    <!-- Info Box -->
-    <div class="mt-10 bg-black text-green-400 border-4 border-green-600 p-4 text-sm">
-      SYSTEM STATUS: ONLINE<br>
-      B1 TRAINING MODULE LOADED<br>
-      SELECT A RESOURCE TO CONTINUE YOUR GERMAN JOURNEY 🚀
-    </div>
-
+    </section>
+    <footer>
+      <span>A little progress, every time you show up.</span
+      ><a routerLink="/">← Back to home</a>
+    </footer>
   </div>
-
-</div>
+</main>

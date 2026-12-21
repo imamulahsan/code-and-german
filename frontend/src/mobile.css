@@ -1,0 +1,332 @@
+/* Shared responsive rules keep every learning and pathway page consistent. */
+html {
+  color-scheme: light;
+  scroll-padding-top: 108px;
+}
+body {
+  margin: 0;
+  background: #f7f8f2;
+}
+app-root {
+  display: block;
+}
+app-root main :where(div, section, article, aside, header, nav, label) {
+  min-width: 0;
+}
+app-root main :where(h1, h2, h3, h4, p, li, a, button, span, strong) {
+  overflow-wrap: anywhere;
+}
+app-root :where(img, video, iframe) {
+  max-width: 100%;
+}
+app-root :where(button, input, select, textarea) {
+  touch-action: manipulation;
+}
+app-root
+  main
+  :is(.hero-meta, .course-meta, .card-top, .detail-actions, .video-actions) {
+  flex-wrap: wrap;
+}
+app-root main :is(.breadcrumb, footer) a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+app-root main .breadcrumb {
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+@media (max-width: 900px) {
+  app-root .home .hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+  app-root .home .resource-panel {
+    max-width: none;
+  }
+  app-root .home .pathway-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  app-root .home .card-art {
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+  app-root .home .life-panel {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+  app-root .home .life-tabs {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  app-root .b1-page .resource-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  app-root .b1-page .exam-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  app-root
+    main:is(.university-page, .ausbildung-page, .pathways-page, .exam-page)
+    header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+  app-root main :is(.campus-art, .workshop-art, .route-art, .exam-art) {
+    display: none;
+  }
+  app-root .course-page .course-hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+  app-root .course-page .hero-art {
+    display: none;
+  }
+}
+
+@media (max-width: 700px) {
+  html {
+    scroll-padding-top: 94px;
+  }
+  app-root main[class] .wrap {
+    padding-inline: 16px;
+  }
+  app-root main[class] h1 {
+    font-size: clamp(32px, 8.5vw, 48px);
+    line-height: 1.08;
+    letter-spacing: -1.5px;
+  }
+  app-root main[class] :is(.intro, .hero-description, .study-note) {
+    font-size: 14px;
+    line-height: 1.75;
+  }
+  app-root
+    main[class]
+    :is(
+      .primary,
+      .secondary,
+      .text-link,
+      .text-button,
+      .source-link,
+      .studied-button,
+      .explored-button,
+      .save-button,
+      .exam-entry-link
+    ) {
+    min-height: 48px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    line-height: 1.5;
+    text-align: center;
+  }
+  app-root main[class] :is(button, input, select, textarea) {
+    min-height: 44px;
+  }
+  app-root main[class] :is(input, select, textarea) {
+    font-size: 16px;
+  }
+  app-root main[class] :is(.heading, .section-heading) {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  app-root main[class] :is(.hero-actions, .actions) {
+    gap: 12px;
+  }
+  app-root main[class] :is(.hero-actions, .actions) > :is(a, button) {
+    width: 100%;
+  }
+  app-root
+    main[class]
+    :is(
+      .detail,
+      .chapter-details,
+      .video-details,
+      .planning-note,
+      .language-note,
+      .official-practice,
+      .access-note
+    ) {
+    padding: 22px 18px;
+  }
+  app-root
+    main[class]
+    :is(
+      .detail,
+      .watch-layout,
+      .related-grid,
+      .source-grid,
+      .practice-section,
+      .study-tips
+    ) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+  app-root
+    main[class]
+    :is(
+      .detail p:not(.eyebrow),
+      .detail li,
+      .card-copy p,
+      .card-copy > p,
+      .topic-copy p,
+      .chapter-details > p:not(.eyebrow),
+      .video-details > p:not(.eyebrow),
+      .skill-content li,
+      .skill-content > p:not(.eyebrow),
+      .practice-section li,
+      .practice-section p:not(.eyebrow)
+    ) {
+    font-size: 14px;
+    line-height: 1.75;
+  }
+  app-root main[class] :is(.hero-meta, .course-meta) {
+    line-height: 1.7;
+    gap: 10px;
+  }
+  app-root .home .hero {
+    padding-block: 28px 44px;
+  }
+  app-root .home .life-tabs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  app-root .home .life-panel {
+    padding: 22px 18px;
+  }
+  app-root .home .life-tips {
+    font-size: 14px;
+  }
+  app-root .home .phrase {
+    padding: 20px 16px;
+  }
+  app-root .home .closing {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  app-root main[class] footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding-bottom: max(24px, env(safe-area-inset-bottom));
+  }
+  app-root .course-page .poster-bottom {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  app-root .course-page .poster-number {
+    font-size: clamp(64px, 24vw, 130px);
+  }
+  app-root .course-page .chapter-controls {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  app-root .course-page .chapter-controls button {
+    font-size: 14px;
+    padding: 12px 8px;
+  }
+  app-root .course-page .chapter-card-copy h3 {
+    font-size: 16px;
+  }
+  app-root .course-page .chapter-card-copy p {
+    font-size: 12px;
+  }
+  app-root main[class] .filters button {
+    min-height: 48px;
+    font-size: 13px;
+  }
+  app-root main[class] :is(.topic-copy h3, .card-copy h3) {
+    font-size: 20px;
+  }
+  app-root
+    main[class]
+    :is(.topic-action, .card-action, .card-copy > span:last-child) {
+    font-size: 12px;
+  }
+  app-root .b1-page .skill-picker {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  app-root .b1-page .skill-picker a {
+    min-height: 64px;
+  }
+  app-root .b1-page .skill-picker strong {
+    font-size: 15px;
+  }
+  app-root .b1-page .skill-picker span {
+    font-size: 12px;
+  }
+  app-root .exam-page .skill-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  app-root .exam-page .video-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  app-root :is(app-login, app-register) > div {
+    padding: 24px 16px;
+  }
+  app-root :is(app-login, app-register) .max-w-md {
+    padding: 24px 18px;
+    color-scheme: light;
+  }
+  app-root :is(app-login, app-register) :is(input, button) {
+    min-height: 48px;
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 540px) {
+  app-root
+    main[class]
+    :is(
+      .resource-grid,
+      .topic-grid,
+      .pathway-grid,
+      .chapter-grid,
+      .section-grid
+    ) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  app-root main[class] :is(.topic-art, .card-art, .chapter-thumbnail) {
+    aspect-ratio: 16 / 7;
+  }
+  app-root .b1-page .level-stamp {
+    display: none;
+  }
+  app-root .course-page .detail-actions > button {
+    width: 100%;
+  }
+  app-root .exam-page .video-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  app-root .exam-page .video-actions a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    font-size: 14px;
+  }
+  app-root .exam-page .skill-card {
+    padding: 18px 14px;
+  }
+  app-root .exam-page .skill-card strong {
+    font-size: 23px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  app-root *,
+  app-root *::before,
+  app-root *::after {
+    scroll-behavior: auto !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}
+@media (hover: none) {
+  app-root main :is(a, button):hover {
+    transform: none;
+  }
+}

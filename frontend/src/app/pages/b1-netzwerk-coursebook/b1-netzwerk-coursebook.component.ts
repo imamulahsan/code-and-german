@@ -1,50 +1,28 @@
 import { Component } from '@angular/core';
-import { Location } from '@angular/common';
-import { DomSanitizer, SafeResourceUrl } from '@angular/platform-browser';
+import { DomSanitizer } from '@angular/platform-browser';
+import { VideoBookPage } from '../../shared/video-book/video-book-page';
+import { B1_COURSEBOOK_CHAPTERS } from './b1-coursebook.data';
 
 @Component({
   selector: 'app-b1-netzwerk-coursebook',
-  templateUrl: './b1-netzwerk-coursebook.component.html',
-  styleUrls: ['./b1-netzwerk-coursebook.component.css']
+  templateUrl: '../../shared/video-book/video-book-page.html',
+  styleUrls: ['../../shared/video-book/video-book-page.css'],
 })
-export class B1NetzwerkCoursebookComponent {
-  chapters = [
-    { title: 'Chapter 1', youtubeId: 'dQw4w9WgXcQ' },
-    { title: 'Chapter 2', youtubeId: 'jNQXAC9IVRw' },
-    { title: 'Chapter 3', youtubeId: 'dQw4w9WgXcQ' },
-    { title: 'Chapter 4', youtubeId: 'jNQXAC9IVRw' },
-    { title: 'Chapter 5', youtubeId: 'dQw4w9WgXcQ' },
-    { title: 'Chapter 6', youtubeId: 'jNQXAC9IVRw' },
-    { title: 'Chapter 7', youtubeId: 'dQw4w9WgXcQ' },
-    { title: 'Chapter 8', youtubeId: 'jNQXAC9IVRw' },
-    { title: 'Chapter 9', youtubeId: 'dQw4w9WgXcQ' },
-    { title: 'Chapter 10', youtubeId: 'jNQXAC9IVRw' },
-    { title: 'Chapter 11', youtubeId: 'dQw4w9WgXcQ' },
-    { title: 'Chapter 12', youtubeId: 'jNQXAC9IVRw' }
-  ];
-
-  selectedChapter = this.chapters[0];
-  videoUrl!: SafeResourceUrl;
-
-  constructor(
-    private sanitizer: DomSanitizer,
-    private location: Location
-  ) {
-    this.loadVideo(this.selectedChapter.youtubeId);
-  }
-
-  selectChapter(chapter: any): void {
-    this.selectedChapter = chapter;
-    this.loadVideo(chapter.youtubeId);
-  }
-
-  loadVideo(videoId: string): void {
-    this.videoUrl = this.sanitizer.bypassSecurityTrustResourceUrl(
-      `https://www.youtube.com/embed/${videoId}`
-    );
-  }
-
-  goBack(): void {
-    this.location.back();
+export class B1NetzwerkCoursebookComponent extends VideoBookPage {
+  constructor(sanitizer: DomSanitizer) {
+    super(sanitizer, {
+      resourceTitle: 'Coursebook Solve',
+      resourceSubtitle: 'Coursebook solutions',
+      bookTitle: 'Netzwerk B1 Coursebook',
+      brand: 'Netzwerk',
+      route: '/level/b1/netzwerk-coursebook',
+      unit: 'chapter',
+      units: 'chapters',
+      headline: 'Your next chapter.',
+      highlight: 'In German.',
+      description:
+        'Netzwerk B1, one chapter at a time. A space for video explanations, coursebook solutions, and the confidence to keep going.',
+      chapters: B1_COURSEBOOK_CHAPTERS,
+    });
   }
 }

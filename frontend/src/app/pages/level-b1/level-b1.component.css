@@ -1,0 +1,481 @@
+:host {
+  display: block;
+}
+.b1-page {
+  min-height: 100vh;
+  background: #f7f8f2;
+  color: #233f36;
+  font:
+    14px Arial,
+    Helvetica,
+    sans-serif;
+}
+.wrap {
+  max-width: 1280px;
+  margin: auto;
+  padding: 0 48px;
+}
+.breadcrumb {
+  display: flex;
+  gap: 12px;
+  padding: 26px 0;
+  font-size: 11px;
+  color: #566;
+}
+.breadcrumb a:hover {
+  color: #233f36;
+}
+.breadcrumb [aria-current] {
+  color: #233f36;
+}
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  padding: 30px 0 52px;
+}
+.eyebrow {
+  display: block;
+  color: #566;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+  margin-bottom: 18px;
+}
+.dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #17786c;
+  margin-right: 8px;
+}
+h1 {
+  font-size: clamp(35px, 4.2vw, 56px);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -2.2px;
+  margin-bottom: 21px;
+}
+em {
+  font-style: normal;
+  color: #17786c;
+}
+.intro {
+  max-width: 560px;
+  font-size: 14px;
+  line-height: 1.8;
+  color: #566;
+}
+.level-stamp {
+  min-width: 170px;
+  border-left: 1px solid #cdd;
+  padding-left: 40px;
+}
+.level-stamp > span,
+.level-stamp small {
+  display: block;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #566;
+}
+.level-stamp > strong {
+  display: block;
+  font-size: 100px;
+  font-weight: 900;
+  line-height: 1.15;
+  letter-spacing: -8px;
+}
+.level-stamp strong span {
+  color: #17786c;
+}
+.level-stamp small {
+  font-size: 7px;
+  letter-spacing: 1.2px;
+  margin-top: 8px;
+}
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 23px;
+}
+.section-heading h2 {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.7px;
+}
+.section-heading > span {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+  color: #566;
+}
+.resource-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+.resource-card {
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border: 1px solid #cdd;
+  border-radius: 5px;
+  overflow: hidden;
+  transition:
+    border-color 0.2s,
+    transform 0.2s;
+}
+.resource-card:hover {
+  border-color: #17786c;
+  transform: translateY(-4px);
+}
+.card-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 7px;
+  padding: 17px 18px;
+  font-size: 7px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #566;
+  min-height: 53px;
+}
+.card-label > span:last-child {
+  font-size: 15px;
+  color: #233f36;
+}
+.card-visual {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 160px;
+  padding: 18px;
+  background: linear-gradient(125deg, #e3f0e9, #ebf3ee);
+  position: relative;
+  overflow: hidden;
+}
+.flashcards .card-visual {
+  background: linear-gradient(125deg, #e2efe7, #ffffff);
+}
+.exercisebook .card-visual {
+  background: linear-gradient(125deg, #e0eee6, #ecf4ef);
+}
+.grammar .card-visual {
+  background: linear-gradient(125deg, #eaf2eb, #ffffff);
+}
+.visual-word {
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: -1.7px;
+  position: relative;
+  z-index: 1;
+}
+.visual-number {
+  font-size: 75px;
+  font-weight: 900;
+  color: #254f400d;
+  position: absolute;
+  right: 9px;
+  bottom: -13px;
+  letter-spacing: -5px;
+}
+.card-copy {
+  padding: 21px 18px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.resource-name,
+.availability {
+  font-size: 7px;
+  font-weight: 700;
+  letter-spacing: 1.1px;
+  color: #566;
+  display: block;
+  margin-bottom: 11px;
+}
+.availability {
+  color: #17786c;
+}
+.card-copy h3 {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  line-height: 1.25;
+  margin-bottom: 14px;
+}
+.card-copy p {
+  font-size: 12px;
+  color: #566;
+  line-height: 1.8;
+  margin-bottom: 24px;
+}
+.card-action {
+  font-size: 10px;
+  font-weight: 700;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: auto;
+}
+.card-action b {
+  color: #17786c;
+}
+.exam-section {
+  padding: 58px 0 45px;
+}
+.exam-row {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  border: 1px solid #cdd;
+  border-radius: 5px;
+  overflow: hidden;
+  background: #ffffff;
+}
+.exam-intro {
+  padding: 32px;
+  background: linear-gradient(145deg, #e8f2ed, #ecf4ef);
+}
+.exam-intro .eyebrow {
+  font-size: 8px;
+  color: #17786c;
+  line-height: 1.8;
+}
+.exam-intro h3 {
+  font-size: 32px;
+  line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: -1px;
+  margin-bottom: 18px;
+}
+.exam-intro p {
+  font-size: 12px;
+  line-height: 1.8;
+  color: #566;
+}
+.practice-label {
+  display: inline-block;
+  font-size: 8px;
+  letter-spacing: 1px;
+  color: #566;
+  border: 1px solid #cdd;
+  padding: 8px;
+  margin-top: 25px;
+}
+.exam-practice {
+  padding: 26px;
+}
+.skill-picker {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+.skill-picker a {
+  border: 1px solid #cdd;
+  background: #eaf2eb;
+  color: #566;
+  border-radius: 3px;
+  padding: 12px 8px;
+  text-align: left;
+}
+.skill-picker .active {
+  background: #17786c;
+  border-color: #17786c;
+  color: #ffffff;
+}
+.skill-picker a:hover {
+  border-color: #cdd;
+}
+.skill-picker strong,
+.skill-picker span {
+  display: block;
+}
+.skill-picker strong {
+  font-size: 12px;
+}
+.skill-picker span {
+  font-size: 9px;
+  margin-top: 5px;
+}
+.skill-content {
+  padding-top: 27px;
+}
+.skill-content .eyebrow {
+  font-size: 8px;
+  margin-bottom: 12px;
+  color: #17786c;
+}
+.skill-content h4 {
+  font-size: 21px;
+  font-weight: 600;
+  line-height: 1.3;
+  margin-bottom: 12px;
+}
+.skill-content > p:not(.eyebrow),
+.skill-content li {
+  font-size: 12px;
+  line-height: 1.8;
+  color: #566;
+}
+.skill-content ol {
+  list-style: decimal;
+  padding-left: 18px;
+  margin-top: 16px;
+}
+.skill-content li {
+  padding-left: 5px;
+  margin: 6px 0;
+}
+footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  border-top: 1px solid #cdd;
+  padding: 25px 0 35px;
+  font-size: 11px;
+  color: #566;
+}
+footer a {
+  color: #233f36;
+}
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 5px;
+}
+@media (max-width: 1050px) {
+  .wrap {
+    padding: 0 25px;
+  }
+  .card-copy h3 {
+    font-size: 16px;
+  }
+  .card-label,
+  .card-copy,
+  .card-visual {
+    padding-inline: 13px;
+  }
+  .visual-word {
+    font-size: 26px;
+  }
+  .exam-intro {
+    padding: 25px;
+  }
+}
+@media (max-width: 760px) {
+  .resource-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .level-stamp {
+    min-width: 120px;
+    padding-left: 20px;
+  }
+  .level-stamp > strong {
+    font-size: 80px;
+  }
+  .level-stamp small {
+    font-size: 6px;
+  }
+  .exam-row {
+    grid-template-columns: 1fr;
+  }
+  .exam-intro h3 br {
+    display: none;
+  }
+  .exam-intro h3 em {
+    display: block;
+  }
+  .practice-label {
+    margin-top: 15px;
+  }
+  .section-heading > span {
+    font-size: 7px;
+    letter-spacing: 1px;
+  }
+}
+@media (max-width: 450px) {
+  .wrap {
+    padding: 0 20px;
+  }
+  .level-stamp {
+    display: none;
+  }
+  .page-header {
+    padding: 20px 0 35px;
+  }
+  h1 {
+    font-size: 37px;
+  }
+  .section-heading {
+    align-items: start;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .resource-grid {
+    grid-template-columns: 1fr;
+  }
+  .card-visual {
+    height: 160px;
+  }
+  .visual-word {
+    font-size: 35px;
+  }
+  .card-copy h3 {
+    font-size: 21px;
+  }
+  .card-label {
+    min-height: 45px;
+    padding: 12px 18px;
+  }
+  .card-copy {
+    padding: 20px 18px;
+  }
+  .exam-section {
+    padding-top: 40px;
+  }
+  .exam-practice {
+    padding: 20px;
+  }
+  .skill-picker {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .exam-intro h3 {
+    font-size: 29px;
+  }
+  footer {
+    flex-direction: column;
+    gap: 12px;
+  }
+}
+.exam-entry-link {
+  display: inline-block;
+  background: #17786c;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+  border-radius: 3px;
+  padding: 13px 18px;
+  margin-top: 24px;
+}
+.exam-hint {
+  font-size: 12px;
+  line-height: 1.9;
+  color: #566;
+  max-width: 500px;
+  margin-top: 25px;
+}
+
+.card-visual img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 40%;
+}

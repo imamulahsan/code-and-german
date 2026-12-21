@@ -1,0 +1,258 @@
+<main class="course-page">
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a routerLink="/level/b1">B1 resources</a><span aria-hidden="true">/</span
+      ><span aria-current="page">{{ course.resourceTitle }}</span>
+    </nav>
+    <header class="course-hero">
+      <div class="hero-copy">
+        <p class="eyebrow">CODE FOR GERMAN ORIGINAL LEARNING</p>
+        <div class="course-meta">
+          <span class="level-badge">B1</span
+          ><span>{{ chapters.length }} {{ course.units }}</span
+          ><span>{{ course.resourceSubtitle }}</span>
+        </div>
+        <h1>{{ course.headline }}<br /><em>{{ course.highlight }}</em></h1>
+        <p class="hero-description">{{ course.description }}</p>
+        <div class="hero-actions">
+          <a class="primary" [attr.href]="course.route + '#chapter-player'"
+            ><span aria-hidden="true">▶</span> Explore the {{ course.units
+            }}</a
+          ><button
+            type="button"
+            class="secondary"
+            [attr.aria-expanded]="showStudyTips"
+            (click)="showStudyTips = !showStudyTips"
+          >
+            {{ showStudyTips ? "− Hide study tips" : "+ How to use this course"
+            }}
+          </button>
+        </div>
+        <p class="access-caption">
+          Public access · No registration required right now
+        </p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="book">
+          <span>DEUTSCH. WEITERGEDACHT.</span><strong>B<span>1</span></strong>
+          <p>
+            {{ course.brand | uppercase }}<br />{{ course.resourceTitle |
+            uppercase }}
+          </p>
+          <small
+            >{{ chapters.length }} {{ course.units | uppercase }}. YOUR OWN
+            PACE.</small
+          >
+        </div>
+      </div>
+    </header>
+    <section class="study-tips" *ngIf="showStudyTips" aria-label="How to study">
+      <div>
+        <span>01</span>
+        <h2>Bring your book.</h2>
+        <p>
+          Open the {{ course.unit }} and try the exercises before looking at a
+          solution.
+        </p>
+      </div>
+      <div>
+        <span>02</span>
+        <h2>Pause. Try. Replay.</h2>
+        <p>
+          Use each explanation to understand the reasoning, not just the answer.
+        </p>
+      </div>
+      <div>
+        <span>03</span>
+        <h2>Make it your own.</h2>
+        <p>
+          Write a new example and mark the {{ course.unit }} as studied when you
+          are ready.
+        </p>
+      </div>
+    </section>
+    <section
+      id="chapter-player"
+      #chapterPlayer
+      class="player-section"
+      aria-labelledby="player-title"
+    >
+      <div class="section-heading">
+        <h2 id="player-title">Your {{ course.unit }}, in focus.</h2>
+        <span>{{ course.bookTitle | uppercase }}</span>
+      </div>
+      <div class="watch-layout">
+        <div class="player">
+          <ng-container *ngIf="isPlaying && videoUrl; else videoPoster"
+            ><iframe
+              [src]="videoUrl"
+              [title]="course.bookTitle + ' — ' + selectedChapter.title"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe></ng-container
+          ><ng-template #videoPoster
+            ><div class="video-poster">
+              <span class="poster-top">CODE FOR GERMAN <b>B1</b></span
+              ><span class="poster-number" aria-hidden="true"
+                >{{ selectedNumber }}</span
+              >
+              <div class="poster-bottom">
+                <span>{{ selectedChapter.title }}</span
+                ><button
+                  *ngIf="hasVideo"
+                  type="button"
+                  class="play-circle"
+                  (click)="playChapter()"
+                  [attr.aria-label]="'Play ' + selectedChapter.title"
+                >
+                  ▶</button
+                ><span *ngIf="!hasVideo" class="pending-badge"
+                  >VIDEO LINK PENDING</span
+                >
+              </div>
+            </div></ng-template
+          >
+        </div>
+        <div class="chapter-details" aria-live="polite">
+          <p class="eyebrow">
+            {{ course.unit | uppercase }} {{ selectedNumber }} / {{
+            chapters.length }}
+          </p>
+          <h3>{{ selectedChapter.title }}</h3>
+          <span class="detail-tag">{{ course.bookTitle }}</span>
+          <p>{{ selectedChapter.description }}</p>
+          <p class="video-status" *ngIf="!hasVideo">
+            The lesson video will appear here when its link is added. No account
+            is needed for public lessons.
+          </p>
+          <div class="detail-actions">
+            <button
+              *ngIf="!isPlaying"
+              type="button"
+              class="primary"
+              [disabled]="!hasVideo"
+              (click)="playChapter()"
+            >
+              {{ hasVideo ? "▶ Watch " + course.unit : "Video coming soon" }}</button
+            ><button
+              *ngIf="isPlaying"
+              type="button"
+              class="secondary"
+              (click)="stopVideo()"
+            >
+              Close player</button
+            ><button
+              type="button"
+              class="studied-button"
+              [attr.aria-pressed]="
+                completedChapters.has(selectedChapter.number)
+              "
+              (click)="toggleStudied()"
+            >
+              {{ completedChapters.has(selectedChapter.number) ? "✓ Studied ·
+              Undo" : "+ Mark as studied" }}
+            </button>
+          </div>
+          <div class="chapter-controls">
+            <button
+              type="button"
+              (click)="previousChapter()"
+              [disabled]="selectedIndex === 0"
+            >
+              ← Previous</button
+            ><button
+              type="button"
+              (click)="nextChapter()"
+              [disabled]="selectedIndex === chapters.length - 1"
+            >
+              Next {{ course.unit }} →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="chapter-library" aria-labelledby="chapters-title">
+      <div class="section-heading">
+        <div>
+          <h2 id="chapters-title">All {{ course.units }}</h2>
+          <p>Choose a {{ course.unit }}. Find your rhythm.</p>
+        </div>
+        <span>{{ chapters.length }} {{ course.units | uppercase }} · B1</span>
+      </div>
+      <div class="chapter-grid">
+        <button
+          *ngFor="let chapter of chapters; let i = index"
+          type="button"
+          class="chapter-card"
+          [class.selected]="selectedChapter.number === chapter.number"
+          [attr.aria-pressed]="selectedChapter.number === chapter.number"
+          (click)="selectChapter(chapter, chapterPlayer)"
+        >
+          <div
+            class="chapter-thumbnail"
+            [class.tone-two]="i % 3 === 1"
+            [class.tone-three]="i % 3 === 2"
+          >
+            <span class="thumbnail-brand">CODE FOR GERMAN</span
+            ><span class="thumbnail-number" aria-hidden="true"
+              >{{ chapter.number < 10 ? "0" : "" }}{{ chapter.number }}</span
+            ><span class="thumbnail-label"
+              >{{ course.brand | uppercase }} B1</span
+            ><span class="selection-symbol" aria-hidden="true"
+              >{{ selectedChapter.number === chapter.number ? "●" : "↗"
+              }}</span
+            >
+          </div>
+          <div class="chapter-card-copy">
+            <div>
+              <h3>{{ chapter.title }}</h3>
+              <span
+                *ngIf="completedChapters.has(chapter.number)"
+                class="studied-label"
+                >✓ Studied</span
+              >
+            </div>
+            <p>
+              {{ selectedChapter.number === chapter.number ? "Selected " +
+              course.unit : chapter.youtubeId ? "Video lesson & solutions" :
+              "Video link pending" }}
+            </p>
+          </div>
+        </button>
+      </div>
+      <div class="study-progress">
+        <span aria-live="polite"
+          >{{ completedChapters.size }} of {{ chapters.length }} marked as
+          studied <small>For this visit</small></span
+        >
+        <div
+          class="progress-track"
+          role="progressbar"
+          [attr.aria-label]="course.units + ' marked as studied'"
+          [attr.aria-valuenow]="completedChapters.size"
+          aria-valuemin="0"
+          [attr.aria-valuemax]="chapters.length"
+        >
+          <span [style.width.%]="progress"></span>
+        </div>
+      </div>
+    </section>
+    <aside class="access-note" aria-labelledby="access-title">
+      <div>
+        <h2 id="access-title">Open to learn. For now, just press play.</h2>
+        <p>
+          Public lesson videos will be available without signing up. In the
+          future, registration or a verified email may be needed to request
+          access to private lessons. We will explain any access changes before
+          they take effect.
+        </p>
+      </div>
+      <span class="access-badge">PUBLIC ACCESS</span>
+    </aside>
+    <footer>
+      <span>Keep learning. The next step is yours.</span
+      ><a routerLink="/level/b1">← Back to B1 resources</a>
+    </footer>
+  </div>
+</main>

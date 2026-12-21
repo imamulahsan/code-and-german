@@ -1,0 +1,2348 @@
+{
+  "Everyday life and routines": [
+    {
+      "type": "noun",
+      "name": "der Alltag",
+      "meaning_en": "everyday life",
+      "sentence_de": "Im Alltag benutze ich oft öffentliche Verkehrsmittel.",
+      "translation_en": "In everyday life, I often use public transport."
+    },
+    {
+      "type": "noun",
+      "name": "die Gewohnheit",
+      "meaning_en": "habit",
+      "sentence_de": "Es ist eine gute Gewohnheit, regelmäßig zu lesen.",
+      "translation_en": "It is a good habit to read regularly."
+    },
+    {
+      "type": "noun",
+      "name": "die Erledigung",
+      "meaning_en": "errand; task",
+      "sentence_de": "Heute habe ich noch einige Erledigungen zu machen.",
+      "translation_en": "I still have a few errands to run today."
+    },
+    {
+      "type": "noun",
+      "name": "die Freizeit",
+      "meaning_en": "free time",
+      "sentence_de": "In meiner Freizeit gehe ich gern spazieren.",
+      "translation_en": "In my free time, I like going for walks."
+    },
+    {
+      "type": "verb",
+      "name": "sich beeilen",
+      "meaning_en": "to hurry",
+      "sentence_de": "Wir müssen uns beeilen, sonst verpassen wir den Bus.",
+      "translation_en": "We have to hurry, otherwise we will miss the bus."
+    },
+    {
+      "type": "verb",
+      "name": "sich gewöhnen an",
+      "meaning_en": "to get used to",
+      "sentence_de": "Ich habe mich an die frühen Arbeitszeiten gewöhnt.",
+      "translation_en": "I have got used to the early working hours."
+    },
+    {
+      "type": "verb",
+      "name": "verschieben",
+      "meaning_en": "to postpone; reschedule",
+      "sentence_de": "Können wir unser Treffen auf morgen verschieben?",
+      "translation_en": "Can we reschedule our meeting for tomorrow?"
+    },
+    {
+      "type": "verb",
+      "name": "erledigen",
+      "meaning_en": "to get something done",
+      "sentence_de": "Ich erledige meine Einkäufe nach der Arbeit.",
+      "translation_en": "I do my shopping after work."
+    },
+    {
+      "type": "adjective",
+      "name": "alltäglich",
+      "meaning_en": "everyday; ordinary",
+      "sentence_de": "Das ist ein alltägliches Problem.",
+      "translation_en": "That is an everyday problem."
+    },
+    {
+      "type": "adjective",
+      "name": "zuverlässig",
+      "meaning_en": "reliable",
+      "sentence_de": "Mein Kollege ist sehr zuverlässig.",
+      "translation_en": "My colleague is very reliable."
+    },
+    {
+      "type": "adverb",
+      "name": "normalerweise",
+      "meaning_en": "normally",
+      "sentence_de": "Normalerweise stehe ich um sieben Uhr auf.",
+      "translation_en": "I normally get up at seven."
+    },
+    {
+      "type": "adverb",
+      "name": "rechtzeitig",
+      "meaning_en": "on time; in good time",
+      "sentence_de": "Wir sind rechtzeitig angekommen.",
+      "translation_en": "We arrived in good time."
+    },
+    {
+      "type": "noun",
+      "name": "der Tagesablauf",
+      "meaning_en": "daily routine",
+      "sentence_de": "Mein Tagesablauf hat sich seit dem Studienbeginn verändert.",
+      "translation_en": "My daily routine has changed since I started studying."
+    },
+    {
+      "type": "noun",
+      "name": "die Verpflichtung",
+      "meaning_en": "obligation; commitment",
+      "sentence_de": "Wegen einer privaten Verpflichtung kann ich heute nicht kommen.",
+      "translation_en": "I cannot come today because of a personal commitment."
+    },
+    {
+      "type": "verb",
+      "name": "sich vornehmen",
+      "meaning_en": "to intend; set oneself a goal",
+      "sentence_de": "Ich nehme mir vor, jeden Abend zehn Minuten Deutsch zu üben.",
+      "translation_en": "I intend to practise German for ten minutes every evening."
+    },
+    {
+      "type": "verb",
+      "name": "sich ausruhen",
+      "meaning_en": "to rest",
+      "sentence_de": "Nach dem Unterricht ruhe ich mich eine Stunde aus.",
+      "translation_en": "After class, I rest for an hour."
+    },
+    {
+      "type": "adjective",
+      "name": "regelmäßig",
+      "meaning_en": "regular",
+      "sentence_de": "Regelmäßige Pausen helfen mir beim Lernen.",
+      "translation_en": "Regular breaks help me study."
+    },
+    {
+      "type": "adverb",
+      "name": "inzwischen",
+      "meaning_en": "in the meantime; by now",
+      "sentence_de": "Inzwischen kenne ich mich in meiner neuen Stadt gut aus.",
+      "translation_en": "By now, I know my way around my new city well."
+    }
+  ],
+  "Housing and neighbourhood": [
+    {
+      "type": "noun",
+      "name": "die Wohnungssuche",
+      "meaning_en": "apartment search",
+      "sentence_de": "Die Wohnungssuche in einer Großstadt kann schwierig sein.",
+      "translation_en": "Looking for an apartment in a big city can be difficult."
+    },
+    {
+      "type": "noun",
+      "name": "die Nebenkosten",
+      "meaning_en": "additional housing costs",
+      "sentence_de": "Sind die Nebenkosten in der Miete enthalten?",
+      "translation_en": "Are the additional costs included in the rent?"
+    },
+    {
+      "type": "noun",
+      "name": "die Kaution",
+      "meaning_en": "security deposit",
+      "sentence_de": "Vor dem Einzug muss ich die Kaution bezahlen.",
+      "translation_en": "I have to pay the deposit before moving in."
+    },
+    {
+      "type": "noun",
+      "name": "der Mietvertrag",
+      "meaning_en": "rental agreement",
+      "sentence_de": "Ich habe den Mietvertrag gestern unterschrieben.",
+      "translation_en": "I signed the rental agreement yesterday."
+    },
+    {
+      "type": "noun",
+      "name": "der Vermieter",
+      "meaning_en": "landlord",
+      "sentence_de": "Ich habe den Vermieter wegen der kaputten Heizung angerufen.",
+      "translation_en": "I called the landlord about the broken heating."
+    },
+    {
+      "type": "noun",
+      "name": "die Nachbarschaft",
+      "meaning_en": "neighbourhood",
+      "sentence_de": "Unsere Nachbarschaft ist sehr ruhig.",
+      "translation_en": "Our neighbourhood is very quiet."
+    },
+    {
+      "type": "verb",
+      "name": "einziehen",
+      "meaning_en": "to move in",
+      "sentence_de": "Wir ziehen nächsten Monat in unsere neue Wohnung ein.",
+      "translation_en": "We are moving into our new apartment next month."
+    },
+    {
+      "type": "verb",
+      "name": "kündigen",
+      "meaning_en": "to terminate; give notice",
+      "sentence_de": "Ich möchte meinen Mietvertrag zum Jahresende kündigen.",
+      "translation_en": "I would like to terminate my rental agreement at the end of the year."
+    },
+    {
+      "type": "verb",
+      "name": "reparieren",
+      "meaning_en": "to repair",
+      "sentence_de": "Der Hausmeister kommt morgen, um die Tür zu reparieren.",
+      "translation_en": "The caretaker is coming tomorrow to repair the door."
+    },
+    {
+      "type": "adjective",
+      "name": "möbliert",
+      "meaning_en": "furnished",
+      "sentence_de": "Wir suchen eine möblierte Wohnung in Ulm.",
+      "translation_en": "We are looking for a furnished apartment in Ulm."
+    },
+    {
+      "type": "adjective",
+      "name": "geräumig",
+      "meaning_en": "spacious",
+      "sentence_de": "Das Wohnzimmer ist hell und geräumig.",
+      "translation_en": "The living room is bright and spacious."
+    },
+    {
+      "type": "phrase",
+      "name": "zur Verfügung stehen",
+      "meaning_en": "to be available",
+      "sentence_de": "Im Keller steht ein Waschraum zur Verfügung.",
+      "translation_en": "A laundry room is available in the basement."
+    },
+    {
+      "type": "noun",
+      "name": "die Besichtigung",
+      "meaning_en": "viewing; inspection",
+      "sentence_de": "Bei der Besichtigung habe ich nach den Heizkosten gefragt.",
+      "translation_en": "During the viewing, I asked about the heating costs."
+    },
+    {
+      "type": "noun",
+      "name": "der Mitbewohner",
+      "meaning_en": "flatmate; roommate",
+      "sentence_de": "Mein Mitbewohner und ich teilen uns die Küche.",
+      "translation_en": "My flatmate and I share the kitchen."
+    },
+    {
+      "type": "noun",
+      "name": "die Hausordnung",
+      "meaning_en": "house rules",
+      "sentence_de": "Laut Hausordnung sollen wir im Treppenhaus leise sein.",
+      "translation_en": "According to the house rules, we should be quiet in the stairwell."
+    },
+    {
+      "type": "verb",
+      "name": "ausziehen",
+      "meaning_en": "to move out",
+      "sentence_de": "Meine Nachbarin zieht am Ende des Monats aus.",
+      "translation_en": "My neighbour is moving out at the end of the month."
+    },
+    {
+      "type": "adjective",
+      "name": "zentral",
+      "meaning_en": "central; centrally located",
+      "sentence_de": "Die Wohnung liegt zentral, aber die Straße ist laut.",
+      "translation_en": "The apartment is centrally located, but the street is noisy."
+    },
+    {
+      "type": "phrase",
+      "name": "Rücksicht nehmen auf",
+      "meaning_en": "to be considerate of",
+      "sentence_de": "Bitte nimm Rücksicht auf die anderen Bewohner.",
+      "translation_en": "Please be considerate of the other residents."
+    }
+  ],
+  "Employment and job applications": [
+    {
+      "type": "noun",
+      "name": "die Bewerbung",
+      "meaning_en": "job application",
+      "sentence_de": "Ich habe meine Bewerbung gestern abgeschickt.",
+      "translation_en": "I sent my application yesterday."
+    },
+    {
+      "type": "noun",
+      "name": "das Vorstellungsgespräch",
+      "meaning_en": "job interview",
+      "sentence_de": "Nächste Woche habe ich ein Vorstellungsgespräch.",
+      "translation_en": "I have a job interview next week."
+    },
+    {
+      "type": "noun",
+      "name": "die Stellenausschreibung",
+      "meaning_en": "job advertisement",
+      "sentence_de": "In der Stellenausschreibung werden Deutschkenntnisse verlangt.",
+      "translation_en": "The job advertisement requires German language skills."
+    },
+    {
+      "type": "noun",
+      "name": "die Berufserfahrung",
+      "meaning_en": "professional experience",
+      "sentence_de": "Ich habe bereits Berufserfahrung in der Softwareentwicklung.",
+      "translation_en": "I already have professional experience in software development."
+    },
+    {
+      "type": "noun",
+      "name": "die Voraussetzung",
+      "meaning_en": "requirement; prerequisite",
+      "sentence_de": "Ein abgeschlossenes Studium ist eine wichtige Voraussetzung.",
+      "translation_en": "A completed degree is an important requirement."
+    },
+    {
+      "type": "noun",
+      "name": "der Arbeitsvertrag",
+      "meaning_en": "employment contract",
+      "sentence_de": "Ich lese den Arbeitsvertrag sorgfältig durch.",
+      "translation_en": "I read the employment contract carefully."
+    },
+    {
+      "type": "verb",
+      "name": "sich bewerben um",
+      "meaning_en": "to apply for",
+      "sentence_de": "Ich bewerbe mich um eine Stelle als Softwareentwickler.",
+      "translation_en": "I am applying for a position as a software developer."
+    },
+    {
+      "type": "verb",
+      "name": "einstellen",
+      "meaning_en": "to hire",
+      "sentence_de": "Die Firma möchte neue Mitarbeiter einstellen.",
+      "translation_en": "The company wants to hire new employees."
+    },
+    {
+      "type": "verb",
+      "name": "vereinbaren",
+      "meaning_en": "to arrange; agree on",
+      "sentence_de": "Wir haben einen Termin für das Gespräch vereinbart.",
+      "translation_en": "We arranged an appointment for the interview."
+    },
+    {
+      "type": "adjective",
+      "name": "befristet",
+      "meaning_en": "fixed-term",
+      "sentence_de": "Mein Arbeitsvertrag ist auf drei Monate befristet.",
+      "translation_en": "My employment contract is limited to three months."
+    },
+    {
+      "type": "adjective",
+      "name": "berufstätig",
+      "meaning_en": "employed; working",
+      "sentence_de": "Meine Frau und ich sind beide berufstätig.",
+      "translation_en": "My wife and I are both employed."
+    },
+    {
+      "type": "phrase",
+      "name": "in Vollzeit arbeiten",
+      "meaning_en": "to work full-time",
+      "sentence_de": "Nach meinem Master möchte ich in Vollzeit arbeiten.",
+      "translation_en": "After my master's degree, I would like to work full-time."
+    },
+    {
+      "type": "noun",
+      "name": "der Lebenslauf",
+      "meaning_en": "CV; résumé",
+      "sentence_de": "Ich habe meinen Lebenslauf vor der Bewerbung aktualisiert.",
+      "translation_en": "I updated my CV before applying."
+    },
+    {
+      "type": "noun",
+      "name": "das Anschreiben",
+      "meaning_en": "cover letter",
+      "sentence_de": "Im Anschreiben erkläre ich, warum mich die Stelle interessiert.",
+      "translation_en": "In my cover letter, I explain why I am interested in the position."
+    },
+    {
+      "type": "noun",
+      "name": "die Qualifikation",
+      "meaning_en": "qualification",
+      "sentence_de": "Welche Qualifikationen brauche ich für diese Stelle?",
+      "translation_en": "What qualifications do I need for this position?"
+    },
+    {
+      "type": "verb",
+      "name": "sich eignen für",
+      "meaning_en": "to be suitable for",
+      "sentence_de": "Diese Stelle eignet sich für Menschen mit Berufserfahrung.",
+      "translation_en": "This position is suitable for people with professional experience."
+    },
+    {
+      "type": "adjective",
+      "name": "unbefristet",
+      "meaning_en": "permanent; without a fixed end date",
+      "sentence_de": "Ich suche eine unbefristete Stelle in einem kleinen Team.",
+      "translation_en": "I am looking for a permanent position in a small team."
+    },
+    {
+      "type": "phrase",
+      "name": "in Teilzeit arbeiten",
+      "meaning_en": "to work part-time",
+      "sentence_de": "Während des Studiums möchte ich in Teilzeit arbeiten.",
+      "translation_en": "I would like to work part-time during my studies."
+    }
+  ],
+  "Workplace and software development": [
+    {
+      "type": "noun",
+      "name": "die Besprechung",
+      "meaning_en": "meeting",
+      "sentence_de": "Unsere Besprechung findet jeden Montag statt.",
+      "translation_en": "Our meeting takes place every Monday."
+    },
+    {
+      "type": "noun",
+      "name": "die Aufgabe",
+      "meaning_en": "task",
+      "sentence_de": "Ich habe die Aufgabe gemeinsam mit einem Kollegen erledigt.",
+      "translation_en": "I completed the task together with a colleague."
+    },
+    {
+      "type": "noun",
+      "name": "die Verantwortung",
+      "meaning_en": "responsibility",
+      "sentence_de": "Ich übernehme Verantwortung für meine Projekte.",
+      "translation_en": "I take responsibility for my projects."
+    },
+    {
+      "type": "noun",
+      "name": "die Rückmeldung",
+      "meaning_en": "feedback; response",
+      "sentence_de": "Vielen Dank für Ihre schnelle Rückmeldung.",
+      "translation_en": "Thank you for your quick response."
+    },
+    {
+      "type": "noun",
+      "name": "die Frist",
+      "meaning_en": "deadline",
+      "sentence_de": "Wir müssen die Frist unbedingt einhalten.",
+      "translation_en": "We absolutely have to meet the deadline."
+    },
+    {
+      "type": "noun",
+      "name": "der Fehler",
+      "meaning_en": "error; mistake",
+      "sentence_de": "Wir haben einen Fehler in der Anwendung gefunden.",
+      "translation_en": "We found an error in the application."
+    },
+    {
+      "type": "verb",
+      "name": "entwickeln",
+      "meaning_en": "to develop",
+      "sentence_de": "Unser Team entwickelt eine neue Webanwendung.",
+      "translation_en": "Our team is developing a new web application."
+    },
+    {
+      "type": "verb",
+      "name": "beheben",
+      "meaning_en": "to fix; resolve",
+      "sentence_de": "Ich konnte das technische Problem beheben.",
+      "translation_en": "I was able to fix the technical problem."
+    },
+    {
+      "type": "verb",
+      "name": "sich abstimmen mit",
+      "meaning_en": "to coordinate with",
+      "sentence_de": "Ich stimme mich regelmäßig mit meinem Team ab.",
+      "translation_en": "I coordinate regularly with my team."
+    },
+    {
+      "type": "adjective",
+      "name": "zuständig",
+      "meaning_en": "responsible for",
+      "sentence_de": "Wer ist für dieses Projekt zuständig?",
+      "translation_en": "Who is responsible for this project?"
+    },
+    {
+      "type": "adjective",
+      "name": "selbstständig",
+      "meaning_en": "independently; independent",
+      "sentence_de": "Ich kann sowohl im Team als auch selbstständig arbeiten.",
+      "translation_en": "I can work both in a team and independently."
+    },
+    {
+      "type": "phrase",
+      "name": "Bescheid geben",
+      "meaning_en": "to let someone know",
+      "sentence_de": "Bitte gib mir Bescheid, sobald die Aufgabe fertig ist.",
+      "translation_en": "Please let me know as soon as the task is finished."
+    },
+    {
+      "type": "noun",
+      "name": "die Zusammenarbeit",
+      "meaning_en": "collaboration; cooperation",
+      "sentence_de": "Die Zusammenarbeit mit dem neuen Team funktioniert gut.",
+      "translation_en": "Collaboration with the new team is going well."
+    },
+    {
+      "type": "noun",
+      "name": "die Verbesserung",
+      "meaning_en": "improvement",
+      "sentence_de": "Die Verbesserung unserer Webseite braucht Zeit.",
+      "translation_en": "Improving our website takes time."
+    },
+    {
+      "type": "verb",
+      "name": "überprüfen",
+      "meaning_en": "to check; review",
+      "sentence_de": "Bitte überprüfe die Änderungen, bevor wir die Anwendung veröffentlichen.",
+      "translation_en": "Please check the changes before we release the application."
+    },
+    {
+      "type": "verb",
+      "name": "teilnehmen an",
+      "meaning_en": "to participate in",
+      "sentence_de": "Morgen nehme ich an einer Besprechung mit dem Kunden teil.",
+      "translation_en": "Tomorrow, I am taking part in a meeting with the customer."
+    },
+    {
+      "type": "adjective",
+      "name": "dringend",
+      "meaning_en": "urgent",
+      "sentence_de": "Diese dringende Aufgabe muss heute fertig werden.",
+      "translation_en": "This urgent task needs to be finished today."
+    },
+    {
+      "type": "phrase",
+      "name": "eine Frist einhalten",
+      "meaning_en": "to meet a deadline",
+      "sentence_de": "Wir teilen die Arbeit auf, damit wir die Frist einhalten.",
+      "translation_en": "We are dividing up the work so that we can meet the deadline."
+    }
+  ],
+  "Education and language learning": [
+    {
+      "type": "noun",
+      "name": "die Ausbildung",
+      "meaning_en": "vocational training; training",
+      "sentence_de": "Viele Jugendliche beginnen nach der Schule eine Ausbildung.",
+      "translation_en": "Many young people begin vocational training after school."
+    },
+    {
+      "type": "noun",
+      "name": "der Abschluss",
+      "meaning_en": "qualification; degree",
+      "sentence_de": "Mein Abschluss hilft mir bei der Jobsuche.",
+      "translation_en": "My degree helps me in my job search."
+    },
+    {
+      "type": "noun",
+      "name": "die Prüfung",
+      "meaning_en": "examination",
+      "sentence_de": "Ich bereite mich auf die B2-Prüfung vor.",
+      "translation_en": "I am preparing for the B2 examination."
+    },
+    {
+      "type": "noun",
+      "name": "die Teilnahme",
+      "meaning_en": "participation",
+      "sentence_de": "Die Teilnahme am Kurs ist freiwillig.",
+      "translation_en": "Participation in the course is voluntary."
+    },
+    {
+      "type": "noun",
+      "name": "die Kenntnisse",
+      "meaning_en": "knowledge; skills",
+      "sentence_de": "Ich möchte meine Deutschkenntnisse verbessern.",
+      "translation_en": "I would like to improve my German skills."
+    },
+    {
+      "type": "noun",
+      "name": "die Weiterbildung",
+      "meaning_en": "further training",
+      "sentence_de": "Eine Weiterbildung kann die Berufschancen verbessern.",
+      "translation_en": "Further training can improve career prospects."
+    },
+    {
+      "type": "verb",
+      "name": "bestehen",
+      "meaning_en": "to pass; succeed in",
+      "sentence_de": "Ich habe die B1-Prüfung bestanden.",
+      "translation_en": "I passed the B1 examination."
+    },
+    {
+      "type": "verb",
+      "name": "nachholen",
+      "meaning_en": "to catch up on; make up",
+      "sentence_de": "Am Wochenende hole ich den verpassten Unterricht nach.",
+      "translation_en": "At the weekend, I catch up on the lessons I missed."
+    },
+    {
+      "type": "verb",
+      "name": "sich anmelden für",
+      "meaning_en": "to register for",
+      "sentence_de": "Ich möchte mich für einen Intensivkurs anmelden.",
+      "translation_en": "I would like to register for an intensive course."
+    },
+    {
+      "type": "adjective",
+      "name": "mündlich",
+      "meaning_en": "oral; spoken",
+      "sentence_de": "Die mündliche Prüfung dauert nicht lange.",
+      "translation_en": "The oral examination does not take long."
+    },
+    {
+      "type": "adjective",
+      "name": "schriftlich",
+      "meaning_en": "written",
+      "sentence_de": "Bitte bestätigen Sie den Termin schriftlich.",
+      "translation_en": "Please confirm the appointment in writing."
+    },
+    {
+      "type": "phrase",
+      "name": "Fortschritte machen",
+      "meaning_en": "to make progress",
+      "sentence_de": "Mit täglicher Übung mache ich gute Fortschritte.",
+      "translation_en": "With daily practice, I am making good progress."
+    },
+    {
+      "type": "noun",
+      "name": "der Lernstoff",
+      "meaning_en": "learning material; course content",
+      "sentence_de": "Vor der Prüfung wiederhole ich den Lernstoff mit einer Freundin.",
+      "translation_en": "Before the exam, I revise the course content with a friend."
+    },
+    {
+      "type": "noun",
+      "name": "die Aussprache",
+      "meaning_en": "pronunciation",
+      "sentence_de": "Beim lauten Lesen achte ich auf meine Aussprache.",
+      "translation_en": "When reading aloud, I pay attention to my pronunciation."
+    },
+    {
+      "type": "noun",
+      "name": "die Wiederholung",
+      "meaning_en": "revision; repetition",
+      "sentence_de": "Eine kurze Wiederholung hilft mir, die Regeln zu behalten.",
+      "translation_en": "A brief revision helps me remember the rules."
+    },
+    {
+      "type": "verb",
+      "name": "wiederholen",
+      "meaning_en": "to repeat; revise",
+      "sentence_de": "Ich wiederhole die neuen Wörter, damit ich sie nicht vergesse.",
+      "translation_en": "I revise the new words so that I do not forget them."
+    },
+    {
+      "type": "verb",
+      "name": "durchfallen",
+      "meaning_en": "to fail an exam",
+      "sentence_de": "Obwohl ich viel gelernt hatte, bin ich durch die Prüfung gefallen.",
+      "translation_en": "Although I had studied a lot, I failed the exam."
+    },
+    {
+      "type": "adjective",
+      "name": "verständlich",
+      "meaning_en": "understandable; clear",
+      "sentence_de": "Die Lehrerin erklärt die Grammatik mit verständlichen Beispielen.",
+      "translation_en": "The teacher explains the grammar using clear examples."
+    }
+  ],
+  "Health and appointments": [
+    {
+      "type": "noun",
+      "name": "die Beschwerde",
+      "meaning_en": "complaint; symptom",
+      "sentence_de": "Der Arzt fragt mich nach meinen Beschwerden.",
+      "translation_en": "The doctor asks me about my symptoms."
+    },
+    {
+      "type": "noun",
+      "name": "die Untersuchung",
+      "meaning_en": "medical examination",
+      "sentence_de": "Für die Untersuchung brauche ich einen Termin.",
+      "translation_en": "I need an appointment for the examination."
+    },
+    {
+      "type": "noun",
+      "name": "die Überweisung",
+      "meaning_en": "medical referral",
+      "sentence_de": "Meine Hausärztin hat mir eine Überweisung gegeben.",
+      "translation_en": "My family doctor gave me a referral."
+    },
+    {
+      "type": "noun",
+      "name": "die Behandlung",
+      "meaning_en": "treatment",
+      "sentence_de": "Die Behandlung dauert mehrere Wochen.",
+      "translation_en": "The treatment lasts several weeks."
+    },
+    {
+      "type": "noun",
+      "name": "die Krankenkasse",
+      "meaning_en": "health insurance provider",
+      "sentence_de": "Ich habe eine Frage an meine Krankenkasse.",
+      "translation_en": "I have a question for my health insurance provider."
+    },
+    {
+      "type": "noun",
+      "name": "das Rezept",
+      "meaning_en": "prescription",
+      "sentence_de": "Mit dem Rezept gehe ich in die Apotheke.",
+      "translation_en": "I go to the pharmacy with the prescription."
+    },
+    {
+      "type": "verb",
+      "name": "sich erkälten",
+      "meaning_en": "to catch a cold",
+      "sentence_de": "Ich habe mich letzte Woche erkältet.",
+      "translation_en": "I caught a cold last week."
+    },
+    {
+      "type": "verb",
+      "name": "sich erholen",
+      "meaning_en": "to recover; rest",
+      "sentence_de": "Nach der Krankheit muss ich mich noch erholen.",
+      "translation_en": "I still need to recover after the illness."
+    },
+    {
+      "type": "verb",
+      "name": "untersuchen",
+      "meaning_en": "to examine",
+      "sentence_de": "Die Ärztin möchte mich gründlich untersuchen.",
+      "translation_en": "The doctor would like to examine me thoroughly."
+    },
+    {
+      "type": "adjective",
+      "name": "erschöpft",
+      "meaning_en": "exhausted",
+      "sentence_de": "Nach der langen Schicht bin ich erschöpft.",
+      "translation_en": "I am exhausted after the long shift."
+    },
+    {
+      "type": "adjective",
+      "name": "gesundheitlich",
+      "meaning_en": "health-related",
+      "sentence_de": "Aus gesundheitlichen Gründen kann er nicht teilnehmen.",
+      "translation_en": "He cannot participate for health reasons."
+    },
+    {
+      "type": "phrase",
+      "name": "einen Termin absagen",
+      "meaning_en": "to cancel an appointment",
+      "sentence_de": "Leider muss ich meinen Termin absagen.",
+      "translation_en": "Unfortunately, I have to cancel my appointment."
+    },
+    {
+      "type": "noun",
+      "name": "die Sprechstunde",
+      "meaning_en": "consultation hours",
+      "sentence_de": "Während der Sprechstunde können Sie die Praxis anrufen.",
+      "translation_en": "You can call the practice during consultation hours."
+    },
+    {
+      "type": "noun",
+      "name": "die Versichertenkarte",
+      "meaning_en": "health insurance card",
+      "sentence_de": "Die Mitarbeiterin an der Anmeldung fragt nach meiner Versichertenkarte.",
+      "translation_en": "The receptionist asks for my health insurance card."
+    },
+    {
+      "type": "noun",
+      "name": "die Besserung",
+      "meaning_en": "improvement; recovery",
+      "sentence_de": "Ich wünsche dir gute Besserung.",
+      "translation_en": "I hope you get well soon."
+    },
+    {
+      "type": "verb",
+      "name": "verschreiben",
+      "meaning_en": "to prescribe",
+      "sentence_de": "Die Ärztin hat mir ein Medikament verschrieben.",
+      "translation_en": "The doctor prescribed me some medicine."
+    },
+    {
+      "type": "adjective",
+      "name": "ansteckend",
+      "meaning_en": "contagious",
+      "sentence_de": "Ich bleibe zu Hause, weil meine Krankheit ansteckend ist.",
+      "translation_en": "I am staying at home because my illness is contagious."
+    },
+    {
+      "type": "phrase",
+      "name": "einen Termin vereinbaren",
+      "meaning_en": "to arrange an appointment",
+      "sentence_de": "Ich möchte telefonisch einen Termin vereinbaren.",
+      "translation_en": "I would like to arrange an appointment by phone."
+    }
+  ],
+  "Travel and public transport": [
+    {
+      "type": "noun",
+      "name": "die Verbindung",
+      "meaning_en": "transport connection",
+      "sentence_de": "Gibt es eine direkte Verbindung nach Stuttgart?",
+      "translation_en": "Is there a direct connection to Stuttgart?"
+    },
+    {
+      "type": "noun",
+      "name": "die Verspätung",
+      "meaning_en": "delay",
+      "sentence_de": "Der Zug hat heute zwanzig Minuten Verspätung.",
+      "translation_en": "The train is twenty minutes late today."
+    },
+    {
+      "type": "noun",
+      "name": "der Anschluss",
+      "meaning_en": "connecting service",
+      "sentence_de": "Wegen der Verspätung habe ich meinen Anschluss verpasst.",
+      "translation_en": "I missed my connection because of the delay."
+    },
+    {
+      "type": "noun",
+      "name": "der Bahnsteig",
+      "meaning_en": "railway platform",
+      "sentence_de": "Der Zug fährt von Bahnsteig drei ab.",
+      "translation_en": "The train departs from platform three."
+    },
+    {
+      "type": "noun",
+      "name": "die Unterkunft",
+      "meaning_en": "accommodation",
+      "sentence_de": "Wir suchen eine günstige Unterkunft in Berlin.",
+      "translation_en": "We are looking for inexpensive accommodation in Berlin."
+    },
+    {
+      "type": "noun",
+      "name": "die Fahrkarte",
+      "meaning_en": "ticket",
+      "sentence_de": "Ich kaufe die Fahrkarte am Automaten.",
+      "translation_en": "I buy the ticket at the machine."
+    },
+    {
+      "type": "verb",
+      "name": "umsteigen",
+      "meaning_en": "to change trains or buses",
+      "sentence_de": "In Stuttgart müssen wir umsteigen.",
+      "translation_en": "We have to change trains in Stuttgart."
+    },
+    {
+      "type": "verb",
+      "name": "sich verirren",
+      "meaning_en": "to get lost",
+      "sentence_de": "Ich habe mich in der Altstadt verirrt.",
+      "translation_en": "I got lost in the old town."
+    },
+    {
+      "type": "verb",
+      "name": "ausfallen",
+      "meaning_en": "to be cancelled",
+      "sentence_de": "Unser Zug ist wegen einer Störung ausgefallen.",
+      "translation_en": "Our train was cancelled because of a disruption."
+    },
+    {
+      "type": "adjective",
+      "name": "gültig",
+      "meaning_en": "valid",
+      "sentence_de": "Ist dieses Ticket auch am Wochenende gültig?",
+      "translation_en": "Is this ticket valid at the weekend too?"
+    },
+    {
+      "type": "adjective",
+      "name": "erreichbar",
+      "meaning_en": "accessible; reachable",
+      "sentence_de": "Das Hotel ist gut mit dem Bus erreichbar.",
+      "translation_en": "The hotel is easily accessible by bus."
+    },
+    {
+      "type": "phrase",
+      "name": "den Weg beschreiben",
+      "meaning_en": "to give directions",
+      "sentence_de": "Könnten Sie mir bitte den Weg zum Bahnhof beschreiben?",
+      "translation_en": "Could you please give me directions to the station?"
+    },
+    {
+      "type": "noun",
+      "name": "die Durchsage",
+      "meaning_en": "announcement",
+      "sentence_de": "Wegen der lauten Geräusche habe ich die Durchsage nicht verstanden.",
+      "translation_en": "Because of the loud noise, I did not understand the announcement."
+    },
+    {
+      "type": "noun",
+      "name": "der Fahrplan",
+      "meaning_en": "timetable",
+      "sentence_de": "Laut Fahrplan fährt der letzte Bus um Mitternacht.",
+      "translation_en": "According to the timetable, the last bus leaves at midnight."
+    },
+    {
+      "type": "noun",
+      "name": "die Rückfahrt",
+      "meaning_en": "return journey",
+      "sentence_de": "Für die Rückfahrt haben wir bereits Plätze reserviert.",
+      "translation_en": "We have already reserved seats for the return journey."
+    },
+    {
+      "type": "verb",
+      "name": "entwerten",
+      "meaning_en": "to validate a ticket",
+      "sentence_de": "Auf der Fahrkarte steht, dass ich sie vor der Fahrt entwerten muss.",
+      "translation_en": "The ticket says that I must validate it before travelling."
+    },
+    {
+      "type": "adjective",
+      "name": "direkt",
+      "meaning_en": "direct",
+      "sentence_de": "Gibt es eine direkte Verbindung zum Flughafen?",
+      "translation_en": "Is there a direct connection to the airport?"
+    },
+    {
+      "type": "phrase",
+      "name": "den Anschluss verpassen",
+      "meaning_en": "to miss a connection",
+      "sentence_de": "Wegen der Verspätung haben wir den Anschluss verpasst.",
+      "translation_en": "Because of the delay, we missed our connection."
+    }
+  ],
+  "Shopping and customer service": [
+    {
+      "type": "noun",
+      "name": "der Umtausch",
+      "meaning_en": "exchange",
+      "sentence_de": "Ein Umtausch ist innerhalb von zwei Wochen möglich.",
+      "translation_en": "An exchange is possible within two weeks."
+    },
+    {
+      "type": "noun",
+      "name": "der Kassenbon",
+      "meaning_en": "receipt",
+      "sentence_de": "Bitte bewahren Sie den Kassenbon auf.",
+      "translation_en": "Please keep the receipt."
+    },
+    {
+      "type": "noun",
+      "name": "das Angebot",
+      "meaning_en": "offer; special deal",
+      "sentence_de": "Dieses Angebot gilt nur bis Samstag.",
+      "translation_en": "This offer is valid only until Saturday."
+    },
+    {
+      "type": "noun",
+      "name": "der Mangel",
+      "meaning_en": "defect; shortcoming",
+      "sentence_de": "Das Gerät hat einen technischen Mangel.",
+      "translation_en": "The device has a technical defect."
+    },
+    {
+      "type": "noun",
+      "name": "die Bestellung",
+      "meaning_en": "order",
+      "sentence_de": "Meine Bestellung ist noch nicht angekommen.",
+      "translation_en": "My order has not arrived yet."
+    },
+    {
+      "type": "noun",
+      "name": "die Lieferung",
+      "meaning_en": "delivery",
+      "sentence_de": "Die Lieferung erfolgt am Freitag.",
+      "translation_en": "The delivery will take place on Friday."
+    },
+    {
+      "type": "verb",
+      "name": "sich beschweren über",
+      "meaning_en": "to complain about",
+      "sentence_de": "Ich möchte mich über den schlechten Service beschweren.",
+      "translation_en": "I would like to complain about the poor service."
+    },
+    {
+      "type": "verb",
+      "name": "zurückgeben",
+      "meaning_en": "to return something",
+      "sentence_de": "Kann ich die Jacke zurückgeben?",
+      "translation_en": "Can I return the jacket?"
+    },
+    {
+      "type": "verb",
+      "name": "vergleichen",
+      "meaning_en": "to compare",
+      "sentence_de": "Vor dem Kauf vergleiche ich die Preise.",
+      "translation_en": "I compare prices before making a purchase."
+    },
+    {
+      "type": "adjective",
+      "name": "beschädigt",
+      "meaning_en": "damaged",
+      "sentence_de": "Das Paket war bei der Lieferung beschädigt.",
+      "translation_en": "The parcel was damaged on delivery."
+    },
+    {
+      "type": "adjective",
+      "name": "preiswert",
+      "meaning_en": "reasonably priced",
+      "sentence_de": "Wir haben ein preiswertes Handy gefunden.",
+      "translation_en": "We found a reasonably priced mobile phone."
+    },
+    {
+      "type": "phrase",
+      "name": "das Geld zurückbekommen",
+      "meaning_en": "to get one's money back",
+      "sentence_de": "Wann bekomme ich mein Geld zurück?",
+      "translation_en": "When will I get my money back?"
+    },
+    {
+      "type": "noun",
+      "name": "die Rückgabe",
+      "meaning_en": "return of an item",
+      "sentence_de": "Wie funktioniert die Rückgabe bei einer Onlinebestellung?",
+      "translation_en": "How does returning an online order work?"
+    },
+    {
+      "type": "noun",
+      "name": "die Erstattung",
+      "meaning_en": "refund; reimbursement",
+      "sentence_de": "Ich warte noch auf die Erstattung des Kaufpreises.",
+      "translation_en": "I am still waiting for a refund of the purchase price."
+    },
+    {
+      "type": "noun",
+      "name": "der Kundenservice",
+      "meaning_en": "customer service",
+      "sentence_de": "Der Kundenservice hat auf meine Nachricht geantwortet.",
+      "translation_en": "Customer service replied to my message."
+    },
+    {
+      "type": "verb",
+      "name": "umtauschen",
+      "meaning_en": "to exchange",
+      "sentence_de": "Ich möchte diese Jacke gegen eine größere umtauschen.",
+      "translation_en": "I would like to exchange this jacket for a larger one."
+    },
+    {
+      "type": "adjective",
+      "name": "vorrätig",
+      "meaning_en": "in stock",
+      "sentence_de": "Ist dieser Laptop noch vorrätig?",
+      "translation_en": "Is this laptop still in stock?"
+    },
+    {
+      "type": "phrase",
+      "name": "eine Bestellung aufgeben",
+      "meaning_en": "to place an order",
+      "sentence_de": "Gestern habe ich im Onlineshop eine Bestellung aufgegeben.",
+      "translation_en": "Yesterday, I placed an order in the online shop."
+    }
+  ],
+  "Money and finances": [
+    {
+      "type": "noun",
+      "name": "das Einkommen",
+      "meaning_en": "income",
+      "sentence_de": "Mein Einkommen reicht für die monatlichen Ausgaben.",
+      "translation_en": "My income covers the monthly expenses."
+    },
+    {
+      "type": "noun",
+      "name": "die Ausgabe",
+      "meaning_en": "expense",
+      "sentence_de": "Ich schreibe meine Ausgaben jeden Monat auf.",
+      "translation_en": "I write down my expenses every month."
+    },
+    {
+      "type": "noun",
+      "name": "die Rechnung",
+      "meaning_en": "invoice; bill",
+      "sentence_de": "Ich habe die Rechnung bereits bezahlt.",
+      "translation_en": "I have already paid the bill."
+    },
+    {
+      "type": "noun",
+      "name": "die Überweisung",
+      "meaning_en": "bank transfer",
+      "sentence_de": "Die Überweisung wurde gestern ausgeführt.",
+      "translation_en": "The bank transfer was made yesterday."
+    },
+    {
+      "type": "noun",
+      "name": "das Guthaben",
+      "meaning_en": "credit balance",
+      "sentence_de": "Ich möchte mein Guthaben überprüfen.",
+      "translation_en": "I would like to check my balance."
+    },
+    {
+      "type": "noun",
+      "name": "die Gebühr",
+      "meaning_en": "fee",
+      "sentence_de": "Für die Anmeldung fällt eine Gebühr an.",
+      "translation_en": "There is a fee for registration."
+    },
+    {
+      "type": "verb",
+      "name": "sich leisten",
+      "meaning_en": "to afford",
+      "sentence_de": "Zurzeit kann ich mir kein neues Auto leisten.",
+      "translation_en": "At the moment, I cannot afford a new car."
+    },
+    {
+      "type": "verb",
+      "name": "ausgeben",
+      "meaning_en": "to spend",
+      "sentence_de": "Wie viel Geld gibst du für Lebensmittel aus?",
+      "translation_en": "How much money do you spend on groceries?"
+    },
+    {
+      "type": "verb",
+      "name": "abheben",
+      "meaning_en": "to withdraw money",
+      "sentence_de": "Ich muss noch Geld am Automaten abheben.",
+      "translation_en": "I still need to withdraw money at the cash machine."
+    },
+    {
+      "type": "adjective",
+      "name": "kostenlos",
+      "meaning_en": "free of charge",
+      "sentence_de": "Die Beratung ist kostenlos.",
+      "translation_en": "The consultation is free of charge."
+    },
+    {
+      "type": "adjective",
+      "name": "monatlich",
+      "meaning_en": "monthly",
+      "sentence_de": "Die Miete wird monatlich bezahlt.",
+      "translation_en": "The rent is paid monthly."
+    },
+    {
+      "type": "phrase",
+      "name": "Geld sparen",
+      "meaning_en": "to save money",
+      "sentence_de": "Ich fahre mit dem Bus, um Geld zu sparen.",
+      "translation_en": "I travel by bus to save money."
+    },
+    {
+      "type": "noun",
+      "name": "das Konto",
+      "meaning_en": "bank account",
+      "sentence_de": "Ich prüfe mein Konto regelmäßig mit der Banking-App.",
+      "translation_en": "I check my bank account regularly using the banking app."
+    },
+    {
+      "type": "noun",
+      "name": "der Dauerauftrag",
+      "meaning_en": "standing order",
+      "sentence_de": "Für meine Miete habe ich einen Dauerauftrag eingerichtet.",
+      "translation_en": "I set up a standing order for my rent."
+    },
+    {
+      "type": "noun",
+      "name": "die Ersparnisse",
+      "meaning_en": "savings",
+      "sentence_de": "Mit meinen Ersparnissen bezahle ich den Umzug.",
+      "translation_en": "I am paying for the move with my savings."
+    },
+    {
+      "type": "verb",
+      "name": "überweisen",
+      "meaning_en": "to transfer money",
+      "sentence_de": "Ich überweise dir meinen Anteil morgen.",
+      "translation_en": "I will transfer my share to you tomorrow."
+    },
+    {
+      "type": "adjective",
+      "name": "bezahlbar",
+      "meaning_en": "affordable",
+      "sentence_de": "Wir suchen ein bezahlbares Zimmer in der Nähe der Uni.",
+      "translation_en": "We are looking for an affordable room near the university."
+    },
+    {
+      "type": "phrase",
+      "name": "mit Karte bezahlen",
+      "meaning_en": "to pay by card",
+      "sentence_de": "Kann ich hier mit Karte bezahlen?",
+      "translation_en": "Can I pay by card here?"
+    }
+  ],
+  "Family, relationships and social life": [
+    {
+      "type": "noun",
+      "name": "die Beziehung",
+      "meaning_en": "relationship",
+      "sentence_de": "Eine gute Beziehung braucht Vertrauen.",
+      "translation_en": "A good relationship requires trust."
+    },
+    {
+      "type": "noun",
+      "name": "die Verabredung",
+      "meaning_en": "arranged meeting; date",
+      "sentence_de": "Ich habe heute Abend eine Verabredung.",
+      "translation_en": "I have plans to meet someone this evening."
+    },
+    {
+      "type": "noun",
+      "name": "die Einladung",
+      "meaning_en": "invitation",
+      "sentence_de": "Vielen Dank für die Einladung zur Feier.",
+      "translation_en": "Thank you for the invitation to the celebration."
+    },
+    {
+      "type": "noun",
+      "name": "der Bekannte",
+      "meaning_en": "acquaintance",
+      "sentence_de": "Ein Bekannter hat mir bei der Wohnungssuche geholfen.",
+      "translation_en": "An acquaintance helped me look for an apartment."
+    },
+    {
+      "type": "noun",
+      "name": "das Missverständnis",
+      "meaning_en": "misunderstanding",
+      "sentence_de": "Zum Glück konnten wir das Missverständnis klären.",
+      "translation_en": "Fortunately, we were able to clear up the misunderstanding."
+    },
+    {
+      "type": "noun",
+      "name": "die Unterstützung",
+      "meaning_en": "support",
+      "sentence_de": "Ich bin dankbar für deine Unterstützung.",
+      "translation_en": "I am grateful for your support."
+    },
+    {
+      "type": "verb",
+      "name": "sich kümmern um",
+      "meaning_en": "to take care of",
+      "sentence_de": "Er kümmert sich am Wochenende um die Kinder.",
+      "translation_en": "He takes care of the children at the weekend."
+    },
+    {
+      "type": "verb",
+      "name": "sich unterhalten",
+      "meaning_en": "to have a conversation",
+      "sentence_de": "Wir haben uns lange über unsere Pläne unterhalten.",
+      "translation_en": "We talked about our plans for a long time."
+    },
+    {
+      "type": "verb",
+      "name": "sich verabreden",
+      "meaning_en": "to arrange to meet",
+      "sentence_de": "Wir haben uns für Sonntag verabredet.",
+      "translation_en": "We arranged to meet on Sunday."
+    },
+    {
+      "type": "adjective",
+      "name": "hilfsbereit",
+      "meaning_en": "helpful",
+      "sentence_de": "Meine Nachbarn sind sehr hilfsbereit.",
+      "translation_en": "My neighbours are very helpful."
+    },
+    {
+      "type": "adjective",
+      "name": "gegenseitig",
+      "meaning_en": "mutual; each other",
+      "sentence_de": "Wir helfen uns gegenseitig.",
+      "translation_en": "We help each other."
+    },
+    {
+      "type": "phrase",
+      "name": "in Kontakt bleiben",
+      "meaning_en": "to stay in touch",
+      "sentence_de": "Auch nach dem Kurs möchten wir in Kontakt bleiben.",
+      "translation_en": "We would like to stay in touch even after the course."
+    },
+    {
+      "type": "noun",
+      "name": "die Freundschaft",
+      "meaning_en": "friendship",
+      "sentence_de": "Unsere Freundschaft ist mir sehr wichtig.",
+      "translation_en": "Our friendship is very important to me."
+    },
+    {
+      "type": "noun",
+      "name": "der Streit",
+      "meaning_en": "argument; quarrel",
+      "sentence_de": "Nach dem Streit haben wir ruhig miteinander gesprochen.",
+      "translation_en": "After the argument, we spoke calmly with each other."
+    },
+    {
+      "type": "verb",
+      "name": "sich verstehen mit",
+      "meaning_en": "to get along with",
+      "sentence_de": "Ich verstehe mich gut mit meinen neuen Nachbarn.",
+      "translation_en": "I get along well with my new neighbours."
+    },
+    {
+      "type": "verb",
+      "name": "sich entschuldigen für",
+      "meaning_en": "to apologise for",
+      "sentence_de": "Ich möchte mich für das Missverständnis entschuldigen.",
+      "translation_en": "I would like to apologise for the misunderstanding."
+    },
+    {
+      "type": "adjective",
+      "name": "rücksichtsvoll",
+      "meaning_en": "considerate",
+      "sentence_de": "Meine Mitbewohnerin ist sehr rücksichtsvoll, wenn ich lernen muss.",
+      "translation_en": "My flatmate is very considerate when I need to study."
+    },
+    {
+      "type": "phrase",
+      "name": "jemanden kennenlernen",
+      "meaning_en": "to get to know someone; meet someone",
+      "sentence_de": "Im Sprachkurs habe ich viele nette Menschen kennengelernt.",
+      "translation_en": "I met lots of nice people in the language course."
+    }
+  ],
+  "Food and eating out": [
+    {
+      "type": "noun",
+      "name": "die Ernährung",
+      "meaning_en": "nutrition; diet",
+      "sentence_de": "Eine abwechslungsreiche Ernährung ist mir wichtig.",
+      "translation_en": "A varied diet is important to me."
+    },
+    {
+      "type": "noun",
+      "name": "die Zutat",
+      "meaning_en": "ingredient",
+      "sentence_de": "Welche Zutaten brauchen wir für die Suppe?",
+      "translation_en": "Which ingredients do we need for the soup?"
+    },
+    {
+      "type": "noun",
+      "name": "die Speisekarte",
+      "meaning_en": "menu",
+      "sentence_de": "Könnten Sie uns bitte die Speisekarte bringen?",
+      "translation_en": "Could you please bring us the menu?"
+    },
+    {
+      "type": "noun",
+      "name": "die Beilage",
+      "meaning_en": "side dish",
+      "sentence_de": "Als Beilage hätte ich gern Reis.",
+      "translation_en": "I would like rice as a side dish."
+    },
+    {
+      "type": "noun",
+      "name": "die Portion",
+      "meaning_en": "portion",
+      "sentence_de": "Die Portion war für mich genau richtig.",
+      "translation_en": "The portion was just right for me."
+    },
+    {
+      "type": "noun",
+      "name": "die Unverträglichkeit",
+      "meaning_en": "intolerance",
+      "sentence_de": "Bitte informieren Sie uns über mögliche Unverträglichkeiten.",
+      "translation_en": "Please inform us about any possible intolerances."
+    },
+    {
+      "type": "verb",
+      "name": "zubereiten",
+      "meaning_en": "to prepare food",
+      "sentence_de": "Ich bereite das Abendessen selbst zu.",
+      "translation_en": "I prepare dinner myself."
+    },
+    {
+      "type": "verb",
+      "name": "probieren",
+      "meaning_en": "to try; taste",
+      "sentence_de": "Möchtest du die Suppe probieren?",
+      "translation_en": "Would you like to try the soup?"
+    },
+    {
+      "type": "verb",
+      "name": "reservieren",
+      "meaning_en": "to reserve",
+      "sentence_de": "Ich möchte einen Tisch für vier Personen reservieren.",
+      "translation_en": "I would like to reserve a table for four people."
+    },
+    {
+      "type": "adjective",
+      "name": "haltbar",
+      "meaning_en": "keeps well; shelf-stable",
+      "sentence_de": "Die Milch ist noch bis Freitag haltbar.",
+      "translation_en": "The milk is good until Friday."
+    },
+    {
+      "type": "adjective",
+      "name": "vegetarisch",
+      "meaning_en": "vegetarian",
+      "sentence_de": "Gibt es auch vegetarische Gerichte?",
+      "translation_en": "Are there vegetarian dishes too?"
+    },
+    {
+      "type": "phrase",
+      "name": "etwas zum Mitnehmen bestellen",
+      "meaning_en": "to order something to take away",
+      "sentence_de": "Ich möchte einen Kaffee zum Mitnehmen bestellen.",
+      "translation_en": "I would like to order a coffee to take away."
+    },
+    {
+      "type": "noun",
+      "name": "die Empfehlung",
+      "meaning_en": "recommendation",
+      "sentence_de": "Haben Sie eine Empfehlung für ein vegetarisches Gericht?",
+      "translation_en": "Do you have a recommendation for a vegetarian dish?"
+    },
+    {
+      "type": "noun",
+      "name": "die Reservierung",
+      "meaning_en": "reservation",
+      "sentence_de": "Ich habe eine Reservierung für vier Personen.",
+      "translation_en": "I have a reservation for four people."
+    },
+    {
+      "type": "noun",
+      "name": "das Trinkgeld",
+      "meaning_en": "tip; gratuity",
+      "sentence_de": "Nach dem Essen haben wir ein Trinkgeld gegeben.",
+      "translation_en": "After the meal, we left a tip."
+    },
+    {
+      "type": "verb",
+      "name": "aufwärmen",
+      "meaning_en": "to heat up; reheat",
+      "sentence_de": "Ich wärme die Suppe von gestern auf.",
+      "translation_en": "I am reheating yesterday's soup."
+    },
+    {
+      "type": "adjective",
+      "name": "scharf",
+      "meaning_en": "spicy; hot",
+      "sentence_de": "Ist dieses Gericht sehr scharf?",
+      "translation_en": "Is this dish very spicy?"
+    },
+    {
+      "type": "phrase",
+      "name": "getrennt bezahlen",
+      "meaning_en": "to pay separately",
+      "sentence_de": "Wir möchten bitte getrennt bezahlen.",
+      "translation_en": "We would like to pay separately, please."
+    }
+  ],
+  "Environment and sustainability": [
+    {
+      "type": "noun",
+      "name": "die Umwelt",
+      "meaning_en": "environment",
+      "sentence_de": "Wir sollten mehr für die Umwelt tun.",
+      "translation_en": "We should do more for the environment."
+    },
+    {
+      "type": "noun",
+      "name": "die Mülltrennung",
+      "meaning_en": "waste sorting",
+      "sentence_de": "In unserem Haus ist die Mülltrennung wichtig.",
+      "translation_en": "Waste sorting is important in our building."
+    },
+    {
+      "type": "noun",
+      "name": "die Verschmutzung",
+      "meaning_en": "pollution",
+      "sentence_de": "Der Verkehr führt zu einer stärkeren Verschmutzung der Luft.",
+      "translation_en": "Traffic leads to increased air pollution."
+    },
+    {
+      "type": "noun",
+      "name": "der Klimawandel",
+      "meaning_en": "climate change",
+      "sentence_de": "Der Klimawandel verändert unser Wetter.",
+      "translation_en": "Climate change is changing our weather."
+    },
+    {
+      "type": "noun",
+      "name": "der Verbrauch",
+      "meaning_en": "consumption",
+      "sentence_de": "Wir möchten unseren Stromverbrauch senken.",
+      "translation_en": "We would like to reduce our electricity consumption."
+    },
+    {
+      "type": "noun",
+      "name": "die Verpackung",
+      "meaning_en": "packaging",
+      "sentence_de": "Viele Produkte haben zu viel Verpackung.",
+      "translation_en": "Many products have too much packaging."
+    },
+    {
+      "type": "verb",
+      "name": "vermeiden",
+      "meaning_en": "to avoid",
+      "sentence_de": "Ich versuche, Plastikmüll zu vermeiden.",
+      "translation_en": "I try to avoid plastic waste."
+    },
+    {
+      "type": "verb",
+      "name": "wiederverwenden",
+      "meaning_en": "to reuse",
+      "sentence_de": "Diese Flaschen kann man wiederverwenden.",
+      "translation_en": "These bottles can be reused."
+    },
+    {
+      "type": "verb",
+      "name": "schützen",
+      "meaning_en": "to protect",
+      "sentence_de": "Wir müssen die Natur besser schützen.",
+      "translation_en": "We need to protect nature better."
+    },
+    {
+      "type": "adjective",
+      "name": "umweltfreundlich",
+      "meaning_en": "environmentally friendly",
+      "sentence_de": "Das Fahrrad ist ein umweltfreundliches Verkehrsmittel.",
+      "translation_en": "The bicycle is an environmentally friendly means of transport."
+    },
+    {
+      "type": "adjective",
+      "name": "sparsam",
+      "meaning_en": "economical; frugal",
+      "sentence_de": "Wir gehen sparsam mit Wasser um.",
+      "translation_en": "We use water sparingly."
+    },
+    {
+      "type": "phrase",
+      "name": "auf etwas verzichten",
+      "meaning_en": "to do without something",
+      "sentence_de": "Für kurze Strecken verzichte ich auf das Auto.",
+      "translation_en": "For short distances, I do without the car."
+    },
+    {
+      "type": "noun",
+      "name": "der Abfall",
+      "meaning_en": "waste; rubbish",
+      "sentence_de": "Beim Picknick nehmen wir unseren Abfall wieder mit.",
+      "translation_en": "When we have a picnic, we take our rubbish away with us."
+    },
+    {
+      "type": "noun",
+      "name": "die Mehrwegflasche",
+      "meaning_en": "reusable bottle",
+      "sentence_de": "Ich kaufe Wasser in Mehrwegflaschen.",
+      "translation_en": "I buy water in reusable bottles."
+    },
+    {
+      "type": "noun",
+      "name": "der Stromverbrauch",
+      "meaning_en": "electricity consumption",
+      "sentence_de": "Wir möchten unseren Stromverbrauch senken.",
+      "translation_en": "We would like to reduce our electricity consumption."
+    },
+    {
+      "type": "verb",
+      "name": "entsorgen",
+      "meaning_en": "to dispose of",
+      "sentence_de": "Wo kann ich alte Batterien entsorgen?",
+      "translation_en": "Where can I dispose of old batteries?"
+    },
+    {
+      "type": "adjective",
+      "name": "nachhaltig",
+      "meaning_en": "sustainable",
+      "sentence_de": "Wir überlegen, wie wir im Alltag nachhaltiger leben können.",
+      "translation_en": "We are thinking about how we can live more sustainably in everyday life."
+    },
+    {
+      "type": "phrase",
+      "name": "Energie sparen",
+      "meaning_en": "to save energy",
+      "sentence_de": "Wenn wir das Licht ausschalten, sparen wir Energie.",
+      "translation_en": "When we switch off the lights, we save energy."
+    }
+  ],
+  "Authorities and official documents": [
+    {
+      "type": "noun",
+      "name": "die Behörde",
+      "meaning_en": "government authority",
+      "sentence_de": "Ich habe einen Termin bei der zuständigen Behörde.",
+      "translation_en": "I have an appointment with the responsible authority."
+    },
+    {
+      "type": "noun",
+      "name": "der Antrag",
+      "meaning_en": "application; request",
+      "sentence_de": "Ich muss den Antrag vollständig ausfüllen.",
+      "translation_en": "I have to fill out the application completely."
+    },
+    {
+      "type": "noun",
+      "name": "die Bescheinigung",
+      "meaning_en": "certificate; confirmation",
+      "sentence_de": "Ich brauche eine Bescheinigung über meine Teilnahme.",
+      "translation_en": "I need confirmation of my participation."
+    },
+    {
+      "type": "noun",
+      "name": "der Nachweis",
+      "meaning_en": "proof; evidence",
+      "sentence_de": "Bitte bringen Sie einen Nachweis über Ihr Einkommen mit.",
+      "translation_en": "Please bring proof of your income."
+    },
+    {
+      "type": "noun",
+      "name": "die Unterlagen",
+      "meaning_en": "documents",
+      "sentence_de": "Ich habe alle erforderlichen Unterlagen mitgebracht.",
+      "translation_en": "I brought all the required documents."
+    },
+    {
+      "type": "noun",
+      "name": "die Aufenthaltserlaubnis",
+      "meaning_en": "residence permit",
+      "sentence_de": "Meine Aufenthaltserlaubnis muss verlängert werden.",
+      "translation_en": "My residence permit needs to be renewed."
+    },
+    {
+      "type": "verb",
+      "name": "beantragen",
+      "meaning_en": "to apply for; request",
+      "sentence_de": "Ich möchte einen neuen Ausweis beantragen.",
+      "translation_en": "I would like to apply for a new ID card."
+    },
+    {
+      "type": "verb",
+      "name": "einreichen",
+      "meaning_en": "to submit",
+      "sentence_de": "Bitte reichen Sie die Dokumente bis Freitag ein.",
+      "translation_en": "Please submit the documents by Friday."
+    },
+    {
+      "type": "verb",
+      "name": "verlängern",
+      "meaning_en": "to extend; renew",
+      "sentence_de": "Kann ich die Frist verlängern?",
+      "translation_en": "Can I extend the deadline?"
+    },
+    {
+      "type": "adjective",
+      "name": "erforderlich",
+      "meaning_en": "required",
+      "sentence_de": "Welche Unterlagen sind für den Antrag erforderlich?",
+      "translation_en": "Which documents are required for the application?"
+    },
+    {
+      "type": "adjective",
+      "name": "vollständig",
+      "meaning_en": "complete",
+      "sentence_de": "Das Formular ist jetzt vollständig.",
+      "translation_en": "The form is now complete."
+    },
+    {
+      "type": "phrase",
+      "name": "einen Antrag stellen",
+      "meaning_en": "to submit an application",
+      "sentence_de": "Wo kann ich einen Antrag stellen?",
+      "translation_en": "Where can I submit an application?"
+    },
+    {
+      "type": "noun",
+      "name": "die Unterschrift",
+      "meaning_en": "signature",
+      "sentence_de": "Auf dem Formular fehlt noch Ihre Unterschrift.",
+      "translation_en": "Your signature is still missing from the form."
+    },
+    {
+      "type": "noun",
+      "name": "die Kopie",
+      "meaning_en": "copy",
+      "sentence_de": "Soll ich das Original oder eine Kopie mitbringen?",
+      "translation_en": "Should I bring the original or a copy?"
+    },
+    {
+      "type": "noun",
+      "name": "das Formular",
+      "meaning_en": "form",
+      "sentence_de": "Ich habe eine Frage zu diesem Formular.",
+      "translation_en": "I have a question about this form."
+    },
+    {
+      "type": "verb",
+      "name": "ausfüllen",
+      "meaning_en": "to fill in; complete a form",
+      "sentence_de": "Bitte füllen Sie das Formular leserlich aus.",
+      "translation_en": "Please fill in the form legibly."
+    },
+    {
+      "type": "adjective",
+      "name": "zuständig für",
+      "meaning_en": "responsible for; in charge of",
+      "sentence_de": "Welche Abteilung ist für diese Frage zuständig?",
+      "translation_en": "Which department is responsible for this question?"
+    },
+    {
+      "type": "phrase",
+      "name": "einen Termin wahrnehmen",
+      "meaning_en": "to attend an appointment",
+      "sentence_de": "Leider kann ich den vereinbarten Termin nicht wahrnehmen.",
+      "translation_en": "Unfortunately, I cannot attend the agreed appointment."
+    }
+  ],
+  "Technology and media": [
+    {
+      "type": "noun",
+      "name": "die Nachricht",
+      "meaning_en": "message; news item",
+      "sentence_de": "Ich habe deine Nachricht erst jetzt gelesen.",
+      "translation_en": "I have only just read your message."
+    },
+    {
+      "type": "noun",
+      "name": "die Datei",
+      "meaning_en": "file",
+      "sentence_de": "Ich schicke Ihnen die Datei per E-Mail.",
+      "translation_en": "I will send you the file by email."
+    },
+    {
+      "type": "noun",
+      "name": "der Zugang",
+      "meaning_en": "access",
+      "sentence_de": "Ich habe keinen Zugang zu meinem alten Konto.",
+      "translation_en": "I have no access to my old account."
+    },
+    {
+      "type": "noun",
+      "name": "die Einstellung",
+      "meaning_en": "setting",
+      "sentence_de": "Du kannst die Sprache in den Einstellungen ändern.",
+      "translation_en": "You can change the language in the settings."
+    },
+    {
+      "type": "noun",
+      "name": "die Störung",
+      "meaning_en": "disruption; malfunction",
+      "sentence_de": "Wegen einer Störung funktioniert das Internet nicht.",
+      "translation_en": "The internet is not working because of a disruption."
+    },
+    {
+      "type": "noun",
+      "name": "das Gerät",
+      "meaning_en": "device",
+      "sentence_de": "Dieses Gerät lässt sich leicht bedienen.",
+      "translation_en": "This device is easy to operate."
+    },
+    {
+      "type": "verb",
+      "name": "herunterladen",
+      "meaning_en": "to download",
+      "sentence_de": "Du kannst das Formular auf der Website herunterladen.",
+      "translation_en": "You can download the form from the website."
+    },
+    {
+      "type": "verb",
+      "name": "speichern",
+      "meaning_en": "to save; store",
+      "sentence_de": "Vergiss nicht, deine Änderungen zu speichern.",
+      "translation_en": "Don't forget to save your changes."
+    },
+    {
+      "type": "verb",
+      "name": "veröffentlichen",
+      "meaning_en": "to publish",
+      "sentence_de": "Die Firma hat gestern neue Informationen veröffentlicht.",
+      "translation_en": "The company published new information yesterday."
+    },
+    {
+      "type": "adjective",
+      "name": "verfügbar",
+      "meaning_en": "available",
+      "sentence_de": "Die App ist auch auf Deutsch verfügbar.",
+      "translation_en": "The app is also available in German."
+    },
+    {
+      "type": "adjective",
+      "name": "digital",
+      "meaning_en": "digital",
+      "sentence_de": "Viele Bewerbungen werden heute digital verschickt.",
+      "translation_en": "Many applications are sent digitally nowadays."
+    },
+    {
+      "type": "phrase",
+      "name": "sich über etwas informieren",
+      "meaning_en": "to find out about something",
+      "sentence_de": "Ich informiere mich im Internet über Sprachkurse.",
+      "translation_en": "I look up information about language courses online."
+    },
+    {
+      "type": "noun",
+      "name": "das Netzwerk",
+      "meaning_en": "network",
+      "sentence_de": "Mein Laptop ist mit dem Netzwerk der Bibliothek verbunden.",
+      "translation_en": "My laptop is connected to the library network."
+    },
+    {
+      "type": "noun",
+      "name": "das Passwort",
+      "meaning_en": "password",
+      "sentence_de": "Ich habe mein Passwort vergessen und muss es zurücksetzen.",
+      "translation_en": "I have forgotten my password and need to reset it."
+    },
+    {
+      "type": "noun",
+      "name": "der Anhang",
+      "meaning_en": "attachment",
+      "sentence_de": "Die Unterlagen finden Sie im Anhang meiner E-Mail.",
+      "translation_en": "You will find the documents attached to my email."
+    },
+    {
+      "type": "verb",
+      "name": "hochladen",
+      "meaning_en": "to upload",
+      "sentence_de": "Bitte lade die Datei vor dem Treffen hoch.",
+      "translation_en": "Please upload the file before the meeting."
+    },
+    {
+      "type": "phrase",
+      "name": "erreichbar sein",
+      "meaning_en": "to be reachable; available to contact",
+      "sentence_de": "Während der Reise bin ich per E-Mail erreichbar.",
+      "translation_en": "During the trip, I can be reached by email."
+    },
+    {
+      "type": "phrase",
+      "name": "eine Nachricht weiterleiten",
+      "meaning_en": "to forward a message",
+      "sentence_de": "Kannst du die Nachricht an unser Team weiterleiten?",
+      "translation_en": "Can you forward the message to our team?"
+    }
+  ],
+  "Opinions, discussions and planning": [
+    {
+      "type": "noun",
+      "name": "die Meinung",
+      "meaning_en": "opinion",
+      "sentence_de": "Ich würde gern deine Meinung dazu hören.",
+      "translation_en": "I would like to hear your opinion on that."
+    },
+    {
+      "type": "noun",
+      "name": "der Vorschlag",
+      "meaning_en": "suggestion",
+      "sentence_de": "Dein Vorschlag gefällt mir sehr gut.",
+      "translation_en": "I really like your suggestion."
+    },
+    {
+      "type": "noun",
+      "name": "der Vorteil",
+      "meaning_en": "advantage",
+      "sentence_de": "Ein Vorteil von Homeoffice ist die Zeitersparnis.",
+      "translation_en": "One advantage of working from home is the time saved."
+    },
+    {
+      "type": "noun",
+      "name": "der Nachteil",
+      "meaning_en": "disadvantage",
+      "sentence_de": "Ein Nachteil ist der fehlende persönliche Kontakt.",
+      "translation_en": "One disadvantage is the lack of personal contact."
+    },
+    {
+      "type": "noun",
+      "name": "die Entscheidung",
+      "meaning_en": "decision",
+      "sentence_de": "Wir müssen gemeinsam eine Entscheidung treffen.",
+      "translation_en": "We need to make a decision together."
+    },
+    {
+      "type": "noun",
+      "name": "die Lösung",
+      "meaning_en": "solution",
+      "sentence_de": "Wir haben eine passende Lösung gefunden.",
+      "translation_en": "We found a suitable solution."
+    },
+    {
+      "type": "verb",
+      "name": "vorschlagen",
+      "meaning_en": "to suggest",
+      "sentence_de": "Ich schlage vor, dass wir uns am Sonntag treffen.",
+      "translation_en": "I suggest that we meet on Sunday."
+    },
+    {
+      "type": "verb",
+      "name": "zustimmen",
+      "meaning_en": "to agree",
+      "sentence_de": "In diesem Punkt stimme ich dir zu.",
+      "translation_en": "I agree with you on this point."
+    },
+    {
+      "type": "verb",
+      "name": "überzeugen",
+      "meaning_en": "to convince",
+      "sentence_de": "Seine Argumente haben mich überzeugt.",
+      "translation_en": "His arguments convinced me."
+    },
+    {
+      "type": "adjective",
+      "name": "einverstanden",
+      "meaning_en": "in agreement",
+      "sentence_de": "Bist du mit dem Plan einverstanden?",
+      "translation_en": "Do you agree with the plan?"
+    },
+    {
+      "type": "adjective",
+      "name": "sinnvoll",
+      "meaning_en": "sensible; useful",
+      "sentence_de": "Ich finde es sinnvoll, früh zu buchen.",
+      "translation_en": "I think it makes sense to book early."
+    },
+    {
+      "type": "phrase",
+      "name": "einen Kompromiss finden",
+      "meaning_en": "to find a compromise",
+      "sentence_de": "Vielleicht können wir einen Kompromiss finden.",
+      "translation_en": "Perhaps we can find a compromise."
+    },
+    {
+      "type": "noun",
+      "name": "die Begründung",
+      "meaning_en": "reason; justification",
+      "sentence_de": "Für deine Meinung brauchst du eine klare Begründung.",
+      "translation_en": "You need a clear reason for your opinion."
+    },
+    {
+      "type": "noun",
+      "name": "die Zustimmung",
+      "meaning_en": "agreement; approval",
+      "sentence_de": "Für die Änderung brauchen wir die Zustimmung der Gruppe.",
+      "translation_en": "We need the group's approval for the change."
+    },
+    {
+      "type": "verb",
+      "name": "ablehnen",
+      "meaning_en": "to reject; decline",
+      "sentence_de": "Sie hat den Vorschlag abgelehnt und eine andere Lösung angeboten.",
+      "translation_en": "She rejected the suggestion and offered another solution."
+    },
+    {
+      "type": "verb",
+      "name": "begründen",
+      "meaning_en": "to give reasons for; justify",
+      "sentence_de": "Kannst du deine Entscheidung kurz begründen?",
+      "translation_en": "Can you briefly explain the reasons for your decision?"
+    },
+    {
+      "type": "adjective",
+      "name": "unterschiedlich",
+      "meaning_en": "different; varied",
+      "sentence_de": "Wir haben unterschiedliche Meinungen zu diesem Thema.",
+      "translation_en": "We have different opinions on this topic."
+    },
+    {
+      "type": "phrase",
+      "name": "meiner Meinung nach",
+      "meaning_en": "in my opinion",
+      "sentence_de": "Meiner Meinung nach sollten wir früher anfangen.",
+      "translation_en": "In my opinion, we should start earlier."
+    }
+  ],
+  "Feelings and personality": [
+    {
+      "type": "noun",
+      "name": "die Enttäuschung",
+      "meaning_en": "disappointment",
+      "sentence_de": "Die Absage war eine große Enttäuschung für mich.",
+      "translation_en": "The rejection was a big disappointment for me."
+    },
+    {
+      "type": "noun",
+      "name": "die Hoffnung",
+      "meaning_en": "hope",
+      "sentence_de": "Ich habe die Hoffnung noch nicht aufgegeben.",
+      "translation_en": "I have not given up hope yet."
+    },
+    {
+      "type": "noun",
+      "name": "die Sorge",
+      "meaning_en": "worry; concern",
+      "sentence_de": "Ich mache mir Sorgen um meine Zukunft.",
+      "translation_en": "I worry about my future."
+    },
+    {
+      "type": "noun",
+      "name": "die Geduld",
+      "meaning_en": "patience",
+      "sentence_de": "Beim Sprachenlernen braucht man Geduld.",
+      "translation_en": "Learning languages requires patience."
+    },
+    {
+      "type": "noun",
+      "name": "die Erfahrung",
+      "meaning_en": "experience",
+      "sentence_de": "Das war eine wertvolle Erfahrung für mich.",
+      "translation_en": "That was a valuable experience for me."
+    },
+    {
+      "type": "verb",
+      "name": "sich freuen auf",
+      "meaning_en": "to look forward to",
+      "sentence_de": "Ich freue mich auf das Wochenende.",
+      "translation_en": "I am looking forward to the weekend."
+    },
+    {
+      "type": "verb",
+      "name": "sich ärgern über",
+      "meaning_en": "to be annoyed about",
+      "sentence_de": "Er ärgert sich über die Verspätung.",
+      "translation_en": "He is annoyed about the delay."
+    },
+    {
+      "type": "verb",
+      "name": "sich sorgen um",
+      "meaning_en": "to worry about",
+      "sentence_de": "Sie sorgt sich um ihre Familie.",
+      "translation_en": "She worries about her family."
+    },
+    {
+      "type": "adjective",
+      "name": "zufrieden",
+      "meaning_en": "satisfied",
+      "sentence_de": "Ich bin mit meinem Ergebnis zufrieden.",
+      "translation_en": "I am satisfied with my result."
+    },
+    {
+      "type": "adjective",
+      "name": "enttäuscht",
+      "meaning_en": "disappointed",
+      "sentence_de": "Sie war über die Absage enttäuscht.",
+      "translation_en": "She was disappointed by the rejection."
+    },
+    {
+      "type": "adjective",
+      "name": "geduldig",
+      "meaning_en": "patient",
+      "sentence_de": "Meine Lehrerin ist sehr geduldig.",
+      "translation_en": "My teacher is very patient."
+    },
+    {
+      "type": "adjective",
+      "name": "selbstbewusst",
+      "meaning_en": "confident",
+      "sentence_de": "Im Vorstellungsgespräch möchte ich selbstbewusst auftreten.",
+      "translation_en": "I want to appear confident in the job interview."
+    },
+    {
+      "type": "noun",
+      "name": "die Erleichterung",
+      "meaning_en": "relief",
+      "sentence_de": "Als ich die Zusage bekam, war meine Erleichterung groß.",
+      "translation_en": "When I received the acceptance, I felt very relieved."
+    },
+    {
+      "type": "noun",
+      "name": "das Selbstvertrauen",
+      "meaning_en": "self-confidence",
+      "sentence_de": "Durch regelmäßiges Üben wächst mein Selbstvertrauen.",
+      "translation_en": "Regular practice helps my self-confidence grow."
+    },
+    {
+      "type": "verb",
+      "name": "sich entscheiden für",
+      "meaning_en": "to decide on; choose",
+      "sentence_de": "Ich habe mich für einen Sprachkurs am Abend entschieden.",
+      "translation_en": "I have chosen an evening language course."
+    },
+    {
+      "type": "verb",
+      "name": "sich wundern über",
+      "meaning_en": "to be surprised at",
+      "sentence_de": "Ich wundere mich über seine plötzliche Entscheidung.",
+      "translation_en": "I am surprised by his sudden decision."
+    },
+    {
+      "type": "adjective",
+      "name": "stolz auf",
+      "meaning_en": "proud of",
+      "sentence_de": "Ich bin stolz auf die Fortschritte, die ich gemacht habe.",
+      "translation_en": "I am proud of the progress I have made."
+    },
+    {
+      "type": "adjective",
+      "name": "neugierig",
+      "meaning_en": "curious",
+      "sentence_de": "Ich bin neugierig auf das Leben in meiner neuen Stadt.",
+      "translation_en": "I am curious about life in my new city."
+    }
+  ],
+  "Connectors and useful linking expressions": [
+    {
+      "type": "conjunction",
+      "name": "weil",
+      "meaning_en": "because",
+      "sentence_de": "Ich lerne Deutsch, weil ich hier arbeiten möchte.",
+      "translation_en": "I am learning German because I want to work here."
+    },
+    {
+      "type": "conjunction",
+      "name": "dass",
+      "meaning_en": "that",
+      "sentence_de": "Ich hoffe, dass wir uns bald wiedersehen.",
+      "translation_en": "I hope that we will see each other again soon."
+    },
+    {
+      "type": "conjunction",
+      "name": "obwohl",
+      "meaning_en": "although",
+      "sentence_de": "Obwohl ich müde bin, lerne ich noch Deutsch.",
+      "translation_en": "Although I am tired, I am still studying German."
+    },
+    {
+      "type": "conjunction",
+      "name": "wenn",
+      "meaning_en": "if; whenever",
+      "sentence_de": "Wenn ich Zeit habe, lese ich deutsche Nachrichten.",
+      "translation_en": "When I have time, I read German news."
+    },
+    {
+      "type": "conjunction",
+      "name": "als",
+      "meaning_en": "when (single past event)",
+      "sentence_de": "Als ich nach Deutschland kam, konnte ich kaum Deutsch.",
+      "translation_en": "When I came to Germany, I could hardly speak German."
+    },
+    {
+      "type": "conjunction",
+      "name": "damit",
+      "meaning_en": "so that",
+      "sentence_de": "Ich spreche langsam, damit alle mich verstehen.",
+      "translation_en": "I speak slowly so that everyone understands me."
+    },
+    {
+      "type": "conjunction",
+      "name": "bevor",
+      "meaning_en": "before",
+      "sentence_de": "Ich überprüfe meine Antworten, bevor ich die Prüfung abgebe.",
+      "translation_en": "I check my answers before handing in the exam."
+    },
+    {
+      "type": "conjunction",
+      "name": "nachdem",
+      "meaning_en": "after",
+      "sentence_de": "Nachdem ich die Prüfung bestanden hatte, feierte ich mit meiner Familie.",
+      "translation_en": "After I had passed the exam, I celebrated with my family."
+    },
+    {
+      "type": "conjunction",
+      "name": "während",
+      "meaning_en": "while",
+      "sentence_de": "Während ich koche, höre ich einen Podcast.",
+      "translation_en": "While I cook, I listen to a podcast."
+    },
+    {
+      "type": "conjunction",
+      "name": "falls",
+      "meaning_en": "in case; if",
+      "sentence_de": "Falls du Fragen hast, kannst du mich anrufen.",
+      "translation_en": "If you have questions, you can call me."
+    },
+    {
+      "type": "conjunction",
+      "name": "seitdem",
+      "meaning_en": "since",
+      "sentence_de": "Seitdem ich in Deutschland wohne, spreche ich öfter Deutsch.",
+      "translation_en": "Since I have been living in Germany, I speak German more often."
+    },
+    {
+      "type": "conjunction",
+      "name": "bis",
+      "meaning_en": "until",
+      "sentence_de": "Ich warte hier, bis du zurückkommst.",
+      "translation_en": "I will wait here until you come back."
+    },
+    {
+      "type": "adverb",
+      "name": "deshalb",
+      "meaning_en": "therefore; that is why",
+      "sentence_de": "Ich möchte in Deutschland arbeiten. Deshalb lerne ich Deutsch.",
+      "translation_en": "I want to work in Germany. That is why I am learning German."
+    },
+    {
+      "type": "adverb",
+      "name": "trotzdem",
+      "meaning_en": "nevertheless",
+      "sentence_de": "Es regnet. Trotzdem gehen wir spazieren.",
+      "translation_en": "It is raining. Nevertheless, we are going for a walk."
+    },
+    {
+      "type": "adverb",
+      "name": "außerdem",
+      "meaning_en": "in addition; furthermore",
+      "sentence_de": "Der Kurs ist günstig. Außerdem findet er abends statt.",
+      "translation_en": "The course is inexpensive. In addition, it takes place in the evening."
+    },
+    {
+      "type": "adverb",
+      "name": "allerdings",
+      "meaning_en": "however",
+      "sentence_de": "Der Job gefällt mir. Allerdings ist der Arbeitsweg sehr lang.",
+      "translation_en": "I like the job. However, the commute is very long."
+    },
+    {
+      "type": "adverb",
+      "name": "sonst",
+      "meaning_en": "otherwise",
+      "sentence_de": "Beeil dich, sonst kommen wir zu spät.",
+      "translation_en": "Hurry up, otherwise we will be late."
+    },
+    {
+      "type": "adverb",
+      "name": "zunächst",
+      "meaning_en": "first; initially",
+      "sentence_de": "Zunächst möchte ich meine Deutschkenntnisse verbessern.",
+      "translation_en": "First, I would like to improve my German skills."
+    },
+    {
+      "type": "adverb",
+      "name": "danach",
+      "meaning_en": "afterwards",
+      "sentence_de": "Wir schreiben die Prüfung und gehen danach essen.",
+      "translation_en": "We will take the exam and go out to eat afterwards."
+    },
+    {
+      "type": "adverb",
+      "name": "schließlich",
+      "meaning_en": "finally; after all",
+      "sentence_de": "Schließlich haben wir eine Lösung gefunden.",
+      "translation_en": "Finally, we found a solution."
+    },
+    {
+      "type": "construction",
+      "name": "um … zu",
+      "meaning_en": "in order to",
+      "sentence_de": "Ich übe jeden Tag, um flüssiger sprechen zu können.",
+      "translation_en": "I practise every day in order to speak more fluently."
+    },
+    {
+      "type": "construction",
+      "name": "sowohl … als auch",
+      "meaning_en": "both … and",
+      "sentence_de": "Der Kurs verbessert sowohl das Sprechen als auch das Schreiben.",
+      "translation_en": "The course improves both speaking and writing."
+    },
+    {
+      "type": "construction",
+      "name": "entweder … oder",
+      "meaning_en": "either … or",
+      "sentence_de": "Wir können entweder mit dem Zug oder mit dem Bus fahren.",
+      "translation_en": "We can travel either by train or by bus."
+    },
+    {
+      "type": "construction",
+      "name": "nicht nur … sondern auch",
+      "meaning_en": "not only … but also",
+      "sentence_de": "Er ist nicht nur freundlich, sondern auch sehr hilfsbereit.",
+      "translation_en": "He is not only friendly but also very helpful."
+    },
+    {
+      "type": "conjunction",
+      "name": "ob",
+      "meaning_en": "whether; if in an indirect question",
+      "sentence_de": "Ich weiß noch nicht, ob ich am Treffen teilnehmen kann.",
+      "translation_en": "I do not yet know whether I can attend the meeting."
+    },
+    {
+      "type": "conjunction",
+      "name": "sobald",
+      "meaning_en": "as soon as",
+      "sentence_de": "Ich rufe dich an, sobald ich zu Hause bin.",
+      "translation_en": "I will call you as soon as I am home."
+    },
+    {
+      "type": "conjunction",
+      "name": "solange",
+      "meaning_en": "as long as",
+      "sentence_de": "Du kannst hier lernen, solange die Bibliothek geöffnet ist.",
+      "translation_en": "You can study here as long as the library is open."
+    },
+    {
+      "type": "adverb",
+      "name": "deswegen",
+      "meaning_en": "therefore; for that reason",
+      "sentence_de": "Mein Zug ist ausgefallen. Deswegen komme ich später.",
+      "translation_en": "My train was cancelled. For that reason, I will arrive later."
+    },
+    {
+      "type": "construction",
+      "name": "zwar … aber",
+      "meaning_en": "admittedly … but; although … still",
+      "sentence_de": "Die Wohnung ist zwar klein, aber sie liegt sehr zentral.",
+      "translation_en": "The apartment may be small, but it is very centrally located."
+    },
+    {
+      "type": "construction",
+      "name": "weder … noch",
+      "meaning_en": "neither … nor",
+      "sentence_de": "Ich trinke weder Kaffee noch schwarzen Tee.",
+      "translation_en": "I drink neither coffee nor black tea."
+    }
+  ],
+  "University and student life": [
+    {
+      "type": "noun",
+      "name": "die Vorlesung",
+      "meaning_en": "lecture",
+      "sentence_de": "Nach der Vorlesung stelle ich der Professorin eine Frage.",
+      "translation_en": "After the lecture, I ask the professor a question."
+    },
+    {
+      "type": "noun",
+      "name": "das Seminar",
+      "meaning_en": "seminar",
+      "sentence_de": "Im Seminar diskutieren wir über einen Text.",
+      "translation_en": "In the seminar, we discuss a text."
+    },
+    {
+      "type": "noun",
+      "name": "die Hausarbeit",
+      "meaning_en": "term paper; written assignment",
+      "sentence_de": "Für meine Hausarbeit suche ich Bücher in der Bibliothek.",
+      "translation_en": "I am looking for books in the library for my term paper."
+    },
+    {
+      "type": "noun",
+      "name": "die Lerngruppe",
+      "meaning_en": "study group",
+      "sentence_de": "Unsere Lerngruppe trifft sich jeden Mittwoch.",
+      "translation_en": "Our study group meets every Wednesday."
+    },
+    {
+      "type": "noun",
+      "name": "der Stundenplan",
+      "meaning_en": "timetable; class schedule",
+      "sentence_de": "Am Anfang des Semesters stelle ich meinen Stundenplan zusammen.",
+      "translation_en": "At the beginning of the semester, I put together my class schedule."
+    },
+    {
+      "type": "noun",
+      "name": "das Wohnheim",
+      "meaning_en": "student residence; dormitory",
+      "sentence_de": "Sie wohnt in einem Wohnheim in der Nähe der Hochschule.",
+      "translation_en": "She lives in a student residence near the university."
+    },
+    {
+      "type": "noun",
+      "name": "die Abgabe",
+      "meaning_en": "submission; handing in",
+      "sentence_de": "Vor der Abgabe lese ich meine Hausarbeit noch einmal durch.",
+      "translation_en": "Before submitting it, I read through my term paper once more."
+    },
+    {
+      "type": "verb",
+      "name": "mitschreiben",
+      "meaning_en": "to take notes",
+      "sentence_de": "Während der Vorlesung schreibe ich die wichtigsten Punkte mit.",
+      "translation_en": "During the lecture, I take notes on the most important points."
+    },
+    {
+      "type": "verb",
+      "name": "ausleihen",
+      "meaning_en": "to borrow; lend",
+      "sentence_de": "Ich habe mir drei Bücher aus der Bibliothek ausgeliehen.",
+      "translation_en": "I borrowed three books from the library."
+    },
+    {
+      "type": "verb",
+      "name": "sich vorbereiten auf",
+      "meaning_en": "to prepare for",
+      "sentence_de": "Wir bereiten uns gemeinsam auf die nächste Prüfung vor.",
+      "translation_en": "We are preparing for the next exam together."
+    },
+    {
+      "type": "adjective",
+      "name": "freiwillig",
+      "meaning_en": "voluntary; optional",
+      "sentence_de": "Die Teilnahme an der zusätzlichen Übung ist freiwillig.",
+      "translation_en": "Participation in the additional practice session is optional."
+    },
+    {
+      "type": "phrase",
+      "name": "eine Präsentation halten",
+      "meaning_en": "to give a presentation",
+      "sentence_de": "Nächste Woche halte ich eine Präsentation über mein Projekt.",
+      "translation_en": "Next week, I am giving a presentation about my project."
+    }
+  ]
+}

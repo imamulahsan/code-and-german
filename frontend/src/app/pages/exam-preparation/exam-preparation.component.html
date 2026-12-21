@@ -1,0 +1,191 @@
+<main class="exam-page">
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a routerLink="/level/b1">B1 resources</a><span aria-hidden="true">/</span
+      ><span aria-current="page">Exam Preparation</span>
+    </nav>
+    <header>
+      <div>
+        <p class="eyebrow">
+          <span class="dot"></span> YOUR B1 EXAM PREPARATION SPACE
+        </p>
+        <h1>Four skills.<br /><em>One confident you.</em></h1>
+        <p class="intro">
+          Reading, listening, writing, speaking. Choose your focus, explore
+          video lessons, and put what you learn into practice.
+        </p>
+        <div class="hero-tags">
+          <span>B1 focused</span><span>Public video links</span
+          ><span>Your own pace</span>
+        </div>
+      </div>
+      <div class="exam-art" aria-hidden="true">
+        <span>DEUTSCH / PRÜFUNGSVORBEREITUNG</span
+        ><strong>B<span>1</span></strong>
+        <div>
+          <span>LESEN</span><span>HÖREN</span><span>SCHREIBEN</span
+          ><span>SPRECHEN</span>
+        </div>
+      </div>
+    </header>
+    <section class="skill-section" aria-labelledby="skills-title">
+      <div class="section-heading">
+        <h2 id="skills-title">Choose your focus.</h2>
+        <span>01 — THE FOUR SKILLS</span>
+      </div>
+      <div class="skill-grid" role="group" aria-label="Choose an exam skill">
+        <button
+          *ngFor="let item of skills"
+          type="button"
+          class="skill-card"
+          [class.active]="skill.id === item.id"
+          [attr.aria-pressed]="skill.id === item.id"
+          (click)="selectSkill(item.id)"
+        >
+          <span class="skill-number">{{ item.number }}</span
+          ><strong lang="de">{{ item.name }}</strong
+          ><span class="skill-english"
+            >{{ item.english }} · {{ item.videos.length }} slots</span
+          ><span class="skill-arrow" aria-hidden="true">{{
+            skill.id === item.id ? "●" : "↗"
+          }}</span>
+        </button>
+      </div>
+    </section>
+    <section class="library" aria-labelledby="videos-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">02 — YOUR VIDEO LIBRARY</p>
+          <h2 id="videos-title">
+            <span lang="de">{{ skill.name }}</span>
+            <em>/ {{ skill.english }}</em>
+          </h2>
+        </div>
+        <span aria-live="polite"
+          >{{ skill.videos.length }}
+          {{ skill.videos.length === 1 ? "VIDEO SLOT" : "VIDEO SLOTS" }} ·
+          {{ availableVideoCount }} READY</span
+        >
+      </div>
+      <div class="skill-summary" aria-live="polite">
+        <h3>{{ skill.headline }}</h3>
+        <p>{{ skill.description }}</p>
+      </div>
+      <div class="watch-area" *ngIf="selectedVideo && videoUrl">
+        <div class="player">
+          <iframe
+            [src]="videoUrl"
+            [title]="selectedVideo.title"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <div class="now-playing">
+          <div>
+            <p class="eyebrow">SELECTED VIDEO / {{ skill.name | uppercase }}</p>
+            <h3>{{ selectedVideo.title }}</h3>
+          </div>
+          <button type="button" class="secondary" (click)="stopVideo()">
+            Close player ×
+          </button>
+        </div>
+        <p class="player-note">
+          If the video cannot play here, use its YouTube link below.
+        </p>
+      </div>
+      <div class="video-list">
+        <article
+          *ngFor="let video of skill.videos; let i = index"
+          class="video-card"
+          [class.selected]="selectedVideo?.id === video.id"
+          [class.pending]="!isAvailable(video)"
+        >
+          <button
+            class="video-poster"
+            type="button"
+            (click)="playVideo(video)"
+            [disabled]="!isAvailable(video)"
+            [attr.aria-label]="
+              isAvailable(video)
+                ? 'Watch ' + video.title
+                : video.title + ' — video link pending'
+            "
+          >
+            <span class="poster-meta"
+              >{{ video.exam | uppercase }} <b>VIDEO {{ i + 1 }}</b></span
+            ><span class="poster-word" lang="de">{{ skill.name }}.</span
+            ><span class="poster-bottom"
+              ><span>EXAM PREPARATION</span
+              ><span class="play-icon" aria-hidden="true">{{
+                isAvailable(video) ? "▶" : "+"
+              }}</span></span
+            >
+          </button>
+          <div class="video-details">
+            <p class="eyebrow">{{ video.exam }} · {{ skill.english }}</p>
+            <h3>{{ video.title }}</h3>
+            <span class="creator">{{ video.creator }}</span>
+            <p>{{ video.description }}</p>
+            <div class="video-actions">
+              <button
+                class="primary"
+                type="button"
+                [disabled]="!isAvailable(video)"
+                (click)="playVideo(video)"
+              >
+                {{
+                  isAvailable(video) ? "▶ Watch video" : "Video link pending"
+                }}</button
+              ><a
+                *ngIf="isAvailable(video) && video.sourceUrl"
+                [href]="video.sourceUrl"
+                target="_blank"
+                rel="noopener noreferrer"
+                [attr.aria-label]="
+                  'Open ' + video.title + ' on YouTube (new tab)'
+                "
+                >Open on YouTube ↗</a
+              >
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="library-note">
+        {{ availableVideoCount }} of {{ skill.videos.length }} video slots are
+        ready. Pending slots will become playable when their links are added.
+        Available links open the original publisher's video; exam formats vary
+        by provider.
+      </p>
+    </section>
+    <section class="practice-section" aria-labelledby="practice-title">
+      <div>
+        <p class="eyebrow">03 — WATCH. THEN TRY IT YOURSELF.</p>
+        <h2 id="practice-title">{{ skill.practiceTitle }}</h2>
+        <p>{{ skill.task }}</p>
+      </div>
+      <ol>
+        <li *ngFor="let step of skill.steps">{{ step }}</li>
+      </ol>
+    </section>
+    <a
+      class="official-practice"
+      href="https://www.goethe.de/de/m/spr/prf/ueb/pb1.html"
+      target="_blank"
+      rel="noopener noreferrer"
+      ><div>
+        <span class="eyebrow">GOETHE-INSTITUT / OFFICIAL MATERIALS</span>
+        <h2>Ready to put it all together?</h2>
+        <p>
+          Explore the official B1 practice materials alongside your video
+          lessons.
+        </p>
+      </div>
+      <strong>Open practice materials ↗</strong></a
+    >
+    <footer>
+      <span>A little practice. A little closer.</span
+      ><a routerLink="/level/b1">← Back to B1 resources</a>
+    </footer>
+  </div>
+</main>

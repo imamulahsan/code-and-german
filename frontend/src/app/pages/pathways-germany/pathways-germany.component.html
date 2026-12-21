@@ -1,1 +1,227 @@
-<p>pathways-germany works!</p>
+<main class="pathways-page">
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a routerLink="/">Home</a><span aria-hidden="true">/</span
+      ><span aria-current="page">Other Pathways</span>
+    </nav>
+    <header>
+      <div>
+        <p class="eyebrow">
+          <span class="dot"></span> YOUR NEXT CHAPTER / GERMANY
+        </p>
+        <div class="hero-meta">
+          <span>WORK. LEARN. CONNECT.</span
+          ><span>{{ pathways.length }} routes to explore</span>
+        </div>
+        <h1>Your story.<br /><em>More possibilities.</em></h1>
+        <p class="intro">
+          There is more than one way to build a connection with Germany. Explore
+          work, research, language learning, exchange, and family routes beyond
+          university study and Ausbildung.
+        </p>
+        <div class="hero-actions">
+          <a class="primary" href="/pathways-germany#pathway-library"
+            >Explore the pathways ↗</a
+          ><a class="secondary" routerLink="/level/b1"
+            >Keep building your German →</a
+          >
+        </div>
+        <p class="hero-caption">
+          Different purposes. Different conditions. Start with the route, then
+          check the details.
+        </p>
+      </div>
+      <div class="route-art" aria-hidden="true">
+        <span class="art-label">A NEW DIRECTION STARTS WITH CURIOSITY</span
+        ><strong>DE<span>↗</span></strong>
+        <div class="route-lines"><span></span><span></span><span></span></div>
+        <span class="art-bottom">YOUR AMBITIONS / YOUR NEXT MOVE</span>
+      </div>
+    </header>
+    <section
+      id="pathway-library"
+      class="library"
+      aria-labelledby="library-title"
+    >
+      <div class="heading">
+        <div>
+          <p class="eyebrow">01 — YOUR PATHWAY COLLECTION</p>
+          <h2 id="library-title">Find a direction that speaks to you.</h2>
+        </div>
+        <span>{{ pathways.length }} ROUTES / YOUR OWN PACE</span>
+      </div>
+      <nav class="filters" aria-label="Filter pathways by purpose">
+        <button
+          *ngFor="let category of categories"
+          type="button"
+          [class.active]="selectedCategory === category.id"
+          [attr.aria-pressed]="selectedCategory === category.id"
+          (click)="selectCategory(category.id)"
+        >
+          {{ category.name }} <span>{{ categoryCount(category.id) }}</span>
+        </button>
+      </nav>
+      <div class="collection-label" aria-live="polite">
+        <span>{{ categoryName }}</span
+        ><span
+          >{{ visiblePathways.length }}
+          {{ visiblePathways.length === 1 ? "pathway" : "pathways" }}</span
+        >
+      </div>
+      <div class="pathway-grid">
+        <button
+          *ngFor="let pathway of visiblePathways; let i = index"
+          type="button"
+          class="pathway-card"
+          [class.selected]="selectedPathwayId === pathway.id"
+          [attr.aria-pressed]="selectedPathwayId === pathway.id"
+          (click)="selectPathway(pathway.id)"
+        >
+          <div class="card-art">
+            <span>GERMANY / ANOTHER WAY FORWARD</span
+            ><strong aria-hidden="true"
+              >{{ i + 1 < 10 ? "0" : "" }}{{ i + 1 }}</strong
+            ><span class="card-tag">{{ pathway.tag }}</span>
+          </div>
+          <div class="card-copy">
+            <div>
+              <h3>{{ pathway.title }}</h3>
+              <span
+                class="saved-icon"
+                *ngIf="savedPathways.has(pathway.id)"
+                aria-label="Saved for this visit"
+                >✓</span
+              >
+            </div>
+            <p>{{ pathway.subtitle }}</p>
+            <span class="card-action">{{
+              selectedPathwayId === pathway.id
+                ? "Selected pathway ↓"
+                : "Explore this pathway ↗"
+            }}</span>
+          </div>
+        </button>
+      </div>
+    </section>
+    <section
+      #routeDetails
+      id="route-details"
+      class="detail"
+      aria-labelledby="detail-title"
+      aria-live="polite"
+    >
+      <div class="detail-intro">
+        <p class="eyebrow">02 — YOUR PATHWAY IN FOCUS</p>
+        <span class="detail-tag">{{ selectedPathway.tag }}</span>
+        <h2 id="detail-title">{{ selectedPathway.title }}</h2>
+        <p>{{ selectedPathway.description }}</p>
+        <button
+          class="save-button"
+          type="button"
+          [attr.aria-pressed]="savedPathways.has(selectedPathwayId)"
+          (click)="toggleSaved()"
+        >
+          {{
+            savedPathways.has(selectedPathwayId)
+              ? "✓ Saved for this visit · Undo"
+              : "+ Save for this visit"
+          }}
+        </button>
+      </div>
+      <div class="detail-checks">
+        <p class="eyebrow">WHAT TO CHECK NEXT</p>
+        <ol>
+          <li *ngFor="let check of selectedPathway.checks">{{ check }}</li>
+        </ol>
+        <p class="next-step">{{ selectedPathway.nextStep }}</p>
+        <a
+          class="source-link"
+          [href]="selectedPathway.sourceUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+          >{{ selectedPathway.sourceLabel }} ↗</a
+        >
+      </div>
+    </section>
+    <div class="saved-progress">
+      <span aria-live="polite"
+        >{{ savedPathways.size }} of {{ pathways.length }} pathways saved
+        <small>For this visit</small></span
+      >
+      <div
+        class="progress-track"
+        role="progressbar"
+        aria-label="Pathways saved for this visit"
+        [attr.aria-valuenow]="savedPathways.size"
+        aria-valuemin="0"
+        [attr.aria-valuemax]="pathways.length"
+      >
+        <span [style.width.%]="progress"></span>
+      </div>
+    </div>
+    <aside class="planning-note">
+      <span class="eyebrow">A STARTING POINT FOR YOUR RESEARCH</span>
+      <h2>Explore the route.<br /><em>Check what applies to you.</em></h2>
+      <p>
+        These guides introduce possible purposes of stay. Your nationality,
+        qualifications, current residence status, and plans affect which rules
+        apply. Some routes are temporary. Use the linked official guidance to
+        confirm conditions, permitted activities, and next steps.
+      </p>
+    </aside>
+    <section class="related" aria-labelledby="related-title">
+      <div class="heading">
+        <h2 id="related-title">Still exploring your direction?</h2>
+        <span>MORE FROM CODE FOR GERMAN</span>
+      </div>
+      <div class="related-grid">
+        <a routerLink="/university-study"
+          ><span>THE ACADEMIC PATH</span>
+          <h3>University Study</h3>
+          <p>Explore degrees, entry requirements, and applications.</p>
+          <strong>Discover university study ↗</strong></a
+        ><a routerLink="/ausbildung"
+          ><span>THE PRACTICAL PATH</span>
+          <h3>Ausbildung</h3>
+          <p>Get to know vocational training and how to apply.</p>
+          <strong>Explore Ausbildung ↗</strong></a
+        ><a routerLink="/level/b1"
+          ><span>THE LANGUAGE CONNECTION</span>
+          <h3>German B1</h3>
+          <p>Build the confidence to understand and be understood.</p>
+          <strong>Explore B1 resources ↗</strong></a
+        >
+      </div>
+    </section>
+    <section class="official-resources" aria-labelledby="sources-title">
+      <div class="heading">
+        <h2 id="sources-title">Go straight to the source.</h2>
+        <span>OFFICIAL GUIDANCE</span>
+      </div>
+      <div class="source-grid">
+        <a
+          href="https://www.make-it-in-germany.com/en/visa-recognition/visa-types"
+          target="_blank"
+          rel="noopener noreferrer"
+          ><strong>Make it in Germany ↗</strong
+          ><span>Visa types and qualification-based routes</span></a
+        ><a
+          href="https://visa.diplo.de/"
+          target="_blank"
+          rel="noopener noreferrer"
+          ><strong>Visa Navigator ↗</strong
+          ><span>Federal Foreign Office visa guidance</span></a
+        >
+      </div>
+      <p class="source-note">
+        Start with the exact purpose of your stay. Compare the current official
+        instructions with your situation and the German mission responsible for
+        your application.
+      </p>
+    </section>
+    <footer>
+      <span>A new direction. A little closer to your next chapter.</span
+      ><a routerLink="/">← Back to home</a>
+    </footer>
+  </div>
+</main>

@@ -1,63 +1,28 @@
 import { Component } from '@angular/core';
-import { Location } from '@angular/common';
-import { DomSanitizer, SafeResourceUrl } from '@angular/platform-browser';
+import { DomSanitizer } from '@angular/platform-browser';
+import { VideoBookPage } from '../../shared/video-book/video-book-page';
+import { B1_GRAMMAR_LESSONS } from './b1-grammar.data';
 
 @Component({
   selector: 'app-b1-grammatik-aktiv',
-  templateUrl: './b1-grammatik-aktiv.component.html',
-  styleUrls: ['./b1-grammatik-aktiv.component.css']
+  templateUrl: '../../shared/video-book/video-book-page.html',
+  styleUrls: ['../../shared/video-book/video-book-page.css'],
 })
-export class B1GrammatikAktivComponent {
-  lessons = [
-    { title: 'Lesson 1', youtubeId: 'dQw4w9WgXcQ' },
-    { title: 'Lesson 2', youtubeId: 'jNQXAC9IVRw' },
-    { title: 'Lesson 3', youtubeId: 'dQw4w9WgXcQ' },
-    { title: 'Lesson 4', youtubeId: 'jNQXAC9IVRw' },
-    { title: 'Lesson 5', youtubeId: 'dQw4w9WgXcQ' },
-    { title: 'Lesson 6', youtubeId: 'jNQXAC9IVRw' },
-    { title: 'Lesson 7', youtubeId: 'dQw4w9WgXcQ' },
-    { title: 'Lesson 8', youtubeId: 'jNQXAC9IVRw' },
-    { title: 'Lesson 9', youtubeId: 'dQw4w9WgXcQ' },
-    { title: 'Lesson 10', youtubeId: 'jNQXAC9IVRw' },
-    { title: 'Lesson 11', youtubeId: 'dQw4w9WgXcQ' },
-    { title: 'Lesson 12', youtubeId: 'jNQXAC9IVRw' },
-    { title: 'Lesson 13', youtubeId: 'dQw4w9WgXcQ' },
-    { title: 'Lesson 14', youtubeId: 'jNQXAC9IVRw' },
-    { title: 'Lesson 15', youtubeId: 'dQw4w9WgXcQ' },
-    { title: 'Lesson 16', youtubeId: 'jNQXAC9IVRw' },
-    { title: 'Lesson 17', youtubeId: 'dQw4w9WgXcQ' },
-    { title: 'Lesson 18', youtubeId: 'jNQXAC9IVRw' },
-    { title: 'Lesson 19', youtubeId: 'dQw4w9WgXcQ' },
-    { title: 'Lesson 20', youtubeId: 'jNQXAC9IVRw' },
-    { title: 'Lesson 21', youtubeId: 'dQw4w9WgXcQ' },
-    { title: 'Lesson 22', youtubeId: 'jNQXAC9IVRw' },
-    { title: 'Lesson 23', youtubeId: 'dQw4w9WgXcQ' },
-    { title: 'Lesson 24', youtubeId: 'jNQXAC9IVRw' },
-    { title: 'Lesson 25', youtubeId: 'dQw4w9WgXcQ' }
-  ];
-
-  selectedLesson = this.lessons[0];
-  videoUrl!: SafeResourceUrl;
-
-  constructor(
-    private sanitizer: DomSanitizer,
-    private location: Location
-  ) {
-    this.loadVideo(this.selectedLesson.youtubeId);
-  }
-
-  selectLesson(lesson: any): void {
-    this.selectedLesson = lesson;
-    this.loadVideo(lesson.youtubeId);
-  }
-
-  loadVideo(videoId: string): void {
-    this.videoUrl = this.sanitizer.bypassSecurityTrustResourceUrl(
-      `https://www.youtube.com/embed/${videoId}`
-    );
-  }
-
-  goBack(): void {
-    this.location.back();
+export class B1GrammatikAktivComponent extends VideoBookPage {
+  constructor(sanitizer: DomSanitizer) {
+    super(sanitizer, {
+      resourceTitle: 'Grammar Solve',
+      resourceSubtitle: 'Grammar explanations & solutions',
+      bookTitle: 'Grammatik Aktiv B1',
+      brand: 'Grammatik Aktiv',
+      route: '/level/b1/grammatik-aktiv',
+      unit: 'lesson',
+      units: 'lessons',
+      headline: 'Learn the rules.',
+      highlight: 'Find your flow.',
+      description:
+        'Grammar makes more sense when you put it to work. Explore 25 Grammatik Aktiv B1 lessons with room to pause, practise, and connect the rules with everyday German.',
+      chapters: B1_GRAMMAR_LESSONS,
+    });
   }
 }
